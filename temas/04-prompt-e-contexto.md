@@ -5,7 +5,7 @@
 [← Todos os temas](README.md) · [Fluxo de trabalho](../fluxo/README.md)
 
 <a id="prompt-engineering"></a>
-### ✅ How does Prompt Engineering work?
+### How does Prompt Engineering work? `visto`
 
 [Ler](https://outcomeschool.com/blog/prompt-engineering)
 
@@ -16,7 +16,7 @@ Escrever instruções que o modelo segue bem. Num agente, o SOP do cliente vira 
 - **Pratique em:** [Triagem de mensagens de clientes](../projetos/01-triagem-de-mensagens/README.md)
 
 <a id="system-prompt"></a>
-### ✅ How does the System Prompt work?
+### How does the System Prompt work? `visto`
 
 [Ler](https://outcomeschool.com/blog/system-prompt)
 
@@ -78,7 +78,7 @@ Explorar vários caminhos de raciocínio. Técnica de nicho; saiba que existe.
 - **Pré-requisitos:** [Chain-of-thought](04-prompt-e-contexto.md#cot)
 
 <a id="context-engineering"></a>
-### ✅ What is Context Engineering?
+### What is Context Engineering? `visto`
 
 [Ler](https://outcomeschool.com/blog/context-engineering)
 

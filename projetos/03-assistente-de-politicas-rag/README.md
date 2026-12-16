@@ -21,7 +21,7 @@ Implementar de verdade o que você estudou de RAG: ingestão robusta, busca híb
 
 ## Temas que você vai aplicar
 
-[RAG](../../temas/05-rag.md#rag) ✅, [Chunking](../../temas/05-rag.md#chunking) ✅, [Contextual retrieval](../../temas/05-rag.md#contextual-retrieval), [Hybrid search](../../temas/05-rag.md#hybrid-search) ✅, [BM25](../../temas/05-rag.md#bm25) ✅, [Embedding model](../../temas/05-rag.md#embedding-model) ✅, [Vector db](../../temas/05-rag.md#vector-db) ✅, [Reranker](../../temas/05-rag.md#reranker) ✅, [Query rewriting](../../temas/05-rag.md#query-rewriting), [RAG evaluation](../../temas/08-avaliacao-e-observabilidade.md#rag-evaluation) ✅, [OCR](../../temas/05-rag.md#ocr) ✅, [Hallucination](../../temas/02-como-llms-funcionam.md#hallucination) ✅
+[RAG](../../temas/05-rag.md#rag) `visto`, [Chunking](../../temas/05-rag.md#chunking) `visto`, [Contextual retrieval](../../temas/05-rag.md#contextual-retrieval), [Hybrid search](../../temas/05-rag.md#hybrid-search) `visto`, [BM25](../../temas/05-rag.md#bm25) `visto`, [Embedding model](../../temas/05-rag.md#embedding-model) `visto`, [Vector db](../../temas/05-rag.md#vector-db) `visto`, [Reranker](../../temas/05-rag.md#reranker) `visto`, [Query rewriting](../../temas/05-rag.md#query-rewriting), [RAG evaluation](../../temas/08-avaliacao-e-observabilidade.md#rag-evaluation) `visto`, [OCR](../../temas/05-rag.md#ocr) `visto`, [Hallucination](../../temas/02-como-llms-funcionam.md#hallucination) `visto`
 
 ## Dados
 

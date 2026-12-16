@@ -33,7 +33,7 @@ Marque conforme avança. Para a trilha de estudo, um tema está "feito" quando v
 
 <details><summary>Step 0 · Essenciais: as seis palavras (1)</summary>
 
-- [ ] ✅ [As seis palavras](temas/00-essenciais.md#seis-palavras)
+- [ ] [As seis palavras](temas/00-essenciais.md#seis-palavras) `visto`
 
 </details>
 
@@ -59,26 +59,26 @@ Marque conforme avança. Para a trilha de estudo, um tema está "feito" quando v
 
 <details><summary>Step 2 · Como LLMs funcionam (20)</summary>
 
-- [ ] ✅ [Generative AI](temas/02-como-llms-funcionam.md#generative-ai)
-- [ ] ✅ [LLM](temas/02-como-llms-funcionam.md#llm)
+- [ ] [Generative AI](temas/02-como-llms-funcionam.md#generative-ai) `visto`
+- [ ] [LLM](temas/02-como-llms-funcionam.md#llm) `visto`
 - [ ] [Autoregressive](temas/02-como-llms-funcionam.md#autoregressive)
 - [ ] [Pretraining](temas/02-como-llms-funcionam.md#pretraining)
-- [ ] ✅ [Tokenization](temas/02-como-llms-funcionam.md#tokenization)
+- [ ] [Tokenization](temas/02-como-llms-funcionam.md#tokenization) `visto`
 - [ ] [BPE](temas/02-como-llms-funcionam.md#bpe)
-- [ ] ✅ [Embeddings](temas/02-como-llms-funcionam.md#embeddings)
-- [ ] ✅ [Cosine similarity](temas/02-como-llms-funcionam.md#cosine)
+- [ ] [Embeddings](temas/02-como-llms-funcionam.md#embeddings) `visto`
+- [ ] [Cosine similarity](temas/02-como-llms-funcionam.md#cosine) `visto`
 - [ ] [Transformer](temas/02-como-llms-funcionam.md#transformer)
 - [ ] [Self attention](temas/02-como-llms-funcionam.md#self-attention)
 - [ ] [Evolucao arquitetura](temas/02-como-llms-funcionam.md#evolucao-arquitetura)
 - [ ] [Greedy beam](temas/02-como-llms-funcionam.md#greedy-beam)
-- [ ] ✅ [Temperature](temas/02-como-llms-funcionam.md#temperature)
+- [ ] [Temperature](temas/02-como-llms-funcionam.md#temperature) `visto`
 - [ ] [Top k top p](temas/02-como-llms-funcionam.md#top-k-top-p)
 - [ ] [Stop tokens](temas/02-como-llms-funcionam.md#stop-tokens)
 - [ ] [Logprobs](temas/02-como-llms-funcionam.md#logprobs)
 - [ ] [Streaming](temas/02-como-llms-funcionam.md#streaming)
-- [ ] ✅ [Context window](temas/02-como-llms-funcionam.md#context-window)
+- [ ] [Context window](temas/02-como-llms-funcionam.md#context-window) `visto`
 - [ ] [Lost in the middle](temas/02-como-llms-funcionam.md#lost-in-the-middle)
-- [ ] ✅ [Hallucination](temas/02-como-llms-funcionam.md#hallucination)
+- [ ] [Hallucination](temas/02-como-llms-funcionam.md#hallucination) `visto`
 
 </details>
 
@@ -88,23 +88,23 @@ Marque conforme avança. Para a trilha de estudo, um tema está "feito" quando v
 - [ ] [LRM](temas/03-escolha-de-modelo.md#lrm)
 - [ ] [Test time compute](temas/03-escolha-de-modelo.md#test-time-compute)
 - [ ] [MoE](temas/03-escolha-de-modelo.md#moe)
-- [ ] ✅ [Multimodal](temas/03-escolha-de-modelo.md#multimodal)
+- [ ] [Multimodal](temas/03-escolha-de-modelo.md#multimodal) `visto`
 - [ ] [CLIP](temas/03-escolha-de-modelo.md#clip)
-- [ ] ✅ [VLM](temas/03-escolha-de-modelo.md#vlm)
-- [ ] ✅ [LLM routing](temas/03-escolha-de-modelo.md#llm-routing)
+- [ ] [VLM](temas/03-escolha-de-modelo.md#vlm) `visto`
+- [ ] [LLM routing](temas/03-escolha-de-modelo.md#llm-routing) `visto`
 
 </details>
 
 <details><summary>Step 4 · Prompt engineering e context engineering (10)</summary>
 
-- [ ] ✅ [Prompt engineering](temas/04-prompt-e-contexto.md#prompt-engineering)
-- [ ] ✅ [System prompt](temas/04-prompt-e-contexto.md#system-prompt)
+- [ ] [Prompt engineering](temas/04-prompt-e-contexto.md#prompt-engineering) `visto`
+- [ ] [System prompt](temas/04-prompt-e-contexto.md#system-prompt) `visto`
 - [ ] [In context learning](temas/04-prompt-e-contexto.md#in-context-learning)
 - [ ] [Chain-of-thought](temas/04-prompt-e-contexto.md#cot)
 - [ ] [Self consistency](temas/04-prompt-e-contexto.md#self-consistency)
 - [ ] [Prompt chaining](temas/04-prompt-e-contexto.md#prompt-chaining)
 - [ ] [Tree of thoughts](temas/04-prompt-e-contexto.md#tree-of-thoughts)
-- [ ] ✅ [Context engineering](temas/04-prompt-e-contexto.md#context-engineering)
+- [ ] [Context engineering](temas/04-prompt-e-contexto.md#context-engineering) `visto`
 - [ ] [Context compaction](temas/04-prompt-e-contexto.md#context-compaction)
 - [ ] [Prompt caching](temas/04-prompt-e-contexto.md#prompt-caching)
 
@@ -112,19 +112,19 @@ Marque conforme avança. Para a trilha de estudo, um tema está "feito" quando v
 
 <details><summary>Step 5 · RAG sobre os dados do cliente (24)</summary>
 
-- [ ] ✅ [RAG](temas/05-rag.md#rag)
-- [ ] ✅ [Embedding model](temas/05-rag.md#embedding-model)
-- [ ] ✅ [Vector db](temas/05-rag.md#vector-db)
+- [ ] [RAG](temas/05-rag.md#rag) `visto`
+- [ ] [Embedding model](temas/05-rag.md#embedding-model) `visto`
+- [ ] [Vector db](temas/05-rag.md#vector-db) `visto`
 - [ ] [ANN](temas/05-rag.md#ann)
 - [ ] [HNSW](temas/05-rag.md#hnsw)
-- [ ] ✅ [Semantic search](temas/05-rag.md#semantic-search)
+- [ ] [Semantic search](temas/05-rag.md#semantic-search) `visto`
 - [ ] [Inverted index](temas/05-rag.md#inverted-index)
-- [ ] ✅ [BM25](temas/05-rag.md#bm25)
-- [ ] ✅ [Sparse dense](temas/05-rag.md#sparse-dense)
-- [ ] ✅ [Hybrid search](temas/05-rag.md#hybrid-search)
-- [ ] ✅ [Reranker](temas/05-rag.md#reranker)
-- [ ] ✅ [OCR](temas/05-rag.md#ocr)
-- [ ] ✅ [Chunking](temas/05-rag.md#chunking)
+- [ ] [BM25](temas/05-rag.md#bm25) `visto`
+- [ ] [Sparse dense](temas/05-rag.md#sparse-dense) `visto`
+- [ ] [Hybrid search](temas/05-rag.md#hybrid-search) `visto`
+- [ ] [Reranker](temas/05-rag.md#reranker) `visto`
+- [ ] [OCR](temas/05-rag.md#ocr) `visto`
+- [ ] [Chunking](temas/05-rag.md#chunking) `visto`
 - [ ] [Contextual retrieval](temas/05-rag.md#contextual-retrieval)
 - [ ] [HyDE](temas/05-rag.md#hyde)
 - [ ] [Query rewriting](temas/05-rag.md#query-rewriting)
@@ -132,8 +132,8 @@ Marque conforme avança. Para a trilha de estudo, um tema está "feito" quando v
 - [ ] [Image embeddings](temas/05-rag.md#image-embeddings)
 - [ ] [Embedding cache](temas/05-rag.md#embedding-cache)
 - [ ] [Semantic cache](temas/05-rag.md#semantic-cache)
-- [ ] ✅ [Agentic RAG](temas/05-rag.md#agentic-rag)
-- [ ] ✅ [GraphRAG](temas/05-rag.md#graphrag)
+- [ ] [Agentic RAG](temas/05-rag.md#agentic-rag) `visto`
+- [ ] [GraphRAG](temas/05-rag.md#graphrag) `visto`
 - [ ] [Vectorless RAG](temas/05-rag.md#vectorless-rag)
 - [ ] [Text-to-SQL](temas/05-rag.md#text-to-sql)
 
@@ -141,31 +141,31 @@ Marque conforme avança. Para a trilha de estudo, um tema está "feito" quando v
 
 <details><summary>Step 6 · Agentes e integração de ferramentas (25)</summary>
 
-- [ ] ✅ [AI agent](temas/06-agentes-e-ferramentas.md#ai-agent)
-- [ ] ✅ [Agentic vs generative](temas/06-agentes-e-ferramentas.md#agentic-vs-generative)
-- [ ] ✅ [LLM vs agent](temas/06-agentes-e-ferramentas.md#llm-vs-agent)
+- [ ] [AI agent](temas/06-agentes-e-ferramentas.md#ai-agent) `visto`
+- [ ] [Agentic vs generative](temas/06-agentes-e-ferramentas.md#agentic-vs-generative) `visto`
+- [ ] [LLM vs agent](temas/06-agentes-e-ferramentas.md#llm-vs-agent) `visto`
 - [ ] [Agent vs chatbot](temas/06-agentes-e-ferramentas.md#agent-vs-chatbot)
-- [ ] ✅ [Function calling](temas/06-agentes-e-ferramentas.md#function-calling)
+- [ ] [Function calling](temas/06-agentes-e-ferramentas.md#function-calling) `visto`
 - [ ] [Constrained decoding](temas/06-agentes-e-ferramentas.md#constrained-decoding)
-- [ ] ✅ [Agent loop](temas/06-agentes-e-ferramentas.md#agent-loop)
-- [ ] ✅ [ReAct](temas/06-agentes-e-ferramentas.md#react)
+- [ ] [Agent loop](temas/06-agentes-e-ferramentas.md#agent-loop) `visto`
+- [ ] [ReAct](temas/06-agentes-e-ferramentas.md#react) `visto`
 - [ ] [Plan execute](temas/06-agentes-e-ferramentas.md#plan-execute)
 - [ ] [Reflection](temas/06-agentes-e-ferramentas.md#reflection)
-- [ ] ✅ [Human-in-the-loop](temas/06-agentes-e-ferramentas.md#hitl)
-- [ ] ✅ [Agent memory](temas/06-agentes-e-ferramentas.md#agent-memory)
+- [ ] [Human-in-the-loop](temas/06-agentes-e-ferramentas.md#hitl) `visto`
+- [ ] [Agent memory](temas/06-agentes-e-ferramentas.md#agent-memory) `visto`
 - [ ] [Chatgpt memory](temas/06-agentes-e-ferramentas.md#chatgpt-memory)
-- [ ] ✅ [MCP](temas/06-agentes-e-ferramentas.md#mcp)
+- [ ] [MCP](temas/06-agentes-e-ferramentas.md#mcp) `visto`
 - [ ] [MCP vs API](temas/06-agentes-e-ferramentas.md#mcp-vs-api)
-- [ ] ✅ [Agent skills](temas/06-agentes-e-ferramentas.md#agent-skills)
+- [ ] [Agent skills](temas/06-agentes-e-ferramentas.md#agent-skills) `visto`
 - [ ] [OKF](temas/06-agentes-e-ferramentas.md#okf)
-- [ ] ✅ [Multi agent](temas/06-agentes-e-ferramentas.md#multi-agent)
-- [ ] ✅ [Subagents](temas/06-agentes-e-ferramentas.md#subagents)
+- [ ] [Multi agent](temas/06-agentes-e-ferramentas.md#multi-agent) `visto`
+- [ ] [Subagents](temas/06-agentes-e-ferramentas.md#subagents) `visto`
 - [ ] [Agent communication](temas/06-agentes-e-ferramentas.md#agent-communication)
 - [ ] [A2A](temas/06-agentes-e-ferramentas.md#a2a)
-- [ ] ✅ [Orchestration](temas/06-agentes-e-ferramentas.md#orchestration)
+- [ ] [Orchestration](temas/06-agentes-e-ferramentas.md#orchestration) `visto`
 - [ ] [Computer use](temas/06-agentes-e-ferramentas.md#computer-use)
 - [ ] [Browser agents](temas/06-agentes-e-ferramentas.md#browser-agents)
-- [ ] ✅ [Deep research](temas/06-agentes-e-ferramentas.md#deep-research)
+- [ ] [Deep research](temas/06-agentes-e-ferramentas.md#deep-research) `visto`
 
 </details>
 
@@ -173,9 +173,9 @@ Marque conforme avança. Para a trilha de estudo, um tema está "feito" quando v
 
 - [ ] [Harness](temas/07-engenharia-agentica.md#harness)
 - [ ] [Loop engineering](temas/07-engenharia-agentica.md#loop-engineering)
-- [ ] ✅ [Graph engineering](temas/07-engenharia-agentica.md#graph-engineering)
-- [ ] ✅ [LangChain](temas/07-engenharia-agentica.md#langchain)
-- [ ] ✅ [LangGraph](temas/07-engenharia-agentica.md#langgraph)
+- [ ] [Graph engineering](temas/07-engenharia-agentica.md#graph-engineering) `visto`
+- [ ] [LangChain](temas/07-engenharia-agentica.md#langchain) `visto`
+- [ ] [LangGraph](temas/07-engenharia-agentica.md#langgraph) `visto`
 - [ ] [Claude code](temas/07-engenharia-agentica.md#claude-code)
 - [ ] [Cursor](temas/07-engenharia-agentica.md#cursor)
 
@@ -183,18 +183,18 @@ Marque conforme avança. Para a trilha de estudo, um tema está "feito" quando v
 
 <details><summary>Step 8 · Avaliação e observabilidade (6)</summary>
 
-- [ ] ✅ [LLM evaluation](temas/08-avaliacao-e-observabilidade.md#llm-evaluation)
-- [ ] ✅ [LLM as judge](temas/08-avaliacao-e-observabilidade.md#llm-as-judge)
-- [ ] ✅ [RAG evaluation](temas/08-avaliacao-e-observabilidade.md#rag-evaluation)
+- [ ] [LLM evaluation](temas/08-avaliacao-e-observabilidade.md#llm-evaluation) `visto`
+- [ ] [LLM as judge](temas/08-avaliacao-e-observabilidade.md#llm-as-judge) `visto`
+- [ ] [RAG evaluation](temas/08-avaliacao-e-observabilidade.md#rag-evaluation) `visto`
 - [ ] [Agent evaluation](temas/08-avaliacao-e-observabilidade.md#agent-evaluation)
-- [ ] ✅ [Observability](temas/08-avaliacao-e-observabilidade.md#observability)
+- [ ] [Observability](temas/08-avaliacao-e-observabilidade.md#observability) `visto`
 - [ ] [Drift](temas/08-avaliacao-e-observabilidade.md#drift)
 
 </details>
 
 <details><summary>Step 9 · Segurança e confiança (6)</summary>
 
-- [ ] ✅ [Guardrails](temas/09-seguranca-e-confianca.md#guardrails)
+- [ ] [Guardrails](temas/09-seguranca-e-confianca.md#guardrails) `visto`
 - [ ] [Prompt injection](temas/09-seguranca-e-confianca.md#prompt-injection)
 - [ ] [Jailbreaking](temas/09-seguranca-e-confianca.md#jailbreaking)
 - [ ] [Agent security](temas/09-seguranca-e-confianca.md#agent-security)
@@ -207,17 +207,17 @@ Marque conforme avança. Para a trilha de estudo, um tema está "feito" quando v
 
 - [ ] [Inference optimization](temas/10-latencia-e-custo.md#inference-optimization)
 - [ ] [Prefill decode](temas/10-latencia-e-custo.md#prefill-decode)
-- [ ] ✅ [GPU memory](temas/10-latencia-e-custo.md#gpu-memory)
+- [ ] [GPU memory](temas/10-latencia-e-custo.md#gpu-memory) `visto`
 - [ ] [KV cache](temas/10-latencia-e-custo.md#kv-cache)
 - [ ] [Paged attention](temas/10-latencia-e-custo.md#paged-attention)
 - [ ] [Continuous batching](temas/10-latencia-e-custo.md#continuous-batching)
 - [ ] [Speculative decoding](temas/10-latencia-e-custo.md#speculative-decoding)
 - [ ] [PD disaggregation](temas/10-latencia-e-custo.md#pd-disaggregation)
-- [ ] ✅ [Quantization](temas/10-latencia-e-custo.md#quantization)
-- [ ] ✅ [GGUF](temas/10-latencia-e-custo.md#gguf)
-- [ ] ✅ [llama.cpp](temas/10-latencia-e-custo.md#llama-cpp)
-- [ ] ✅ [Ollama](temas/10-latencia-e-custo.md#ollama)
-- [ ] ✅ [vLLM](temas/10-latencia-e-custo.md#vllm)
+- [ ] [Quantization](temas/10-latencia-e-custo.md#quantization) `visto`
+- [ ] [GGUF](temas/10-latencia-e-custo.md#gguf) `visto`
+- [ ] [llama.cpp](temas/10-latencia-e-custo.md#llama-cpp) `visto`
+- [ ] [Ollama](temas/10-latencia-e-custo.md#ollama) `visto`
+- [ ] [vLLM](temas/10-latencia-e-custo.md#vllm) `visto`
 - [ ] [SGLang](temas/10-latencia-e-custo.md#sglang)
 - [ ] [TensorRT LLM](temas/10-latencia-e-custo.md#tensorrt-llm)
 
@@ -225,14 +225,14 @@ Marque conforme avança. Para a trilha de estudo, um tema está "feito" quando v
 
 <details><summary>Step 11 · Fine-tuning e customização de modelos (11)</summary>
 
-- [ ] ✅ [Fine tuning](temas/11-fine-tuning.md#fine-tuning)
-- [ ] ✅ [RAG vs fine-tuning](temas/11-fine-tuning.md#rag-vs-ft)
+- [ ] [Fine tuning](temas/11-fine-tuning.md#fine-tuning) `visto`
+- [ ] [RAG vs fine-tuning](temas/11-fine-tuning.md#rag-vs-ft) `visto`
 - [ ] [Instruction tuning](temas/11-fine-tuning.md#instruction-tuning)
-- [ ] ✅ [LoRA](temas/11-fine-tuning.md#lora)
-- [ ] ✅ [QLoRA](temas/11-fine-tuning.md#qlora)
+- [ ] [LoRA](temas/11-fine-tuning.md#lora) `visto`
+- [ ] [QLoRA](temas/11-fine-tuning.md#qlora) `visto`
 - [ ] [Prefix tuning](temas/11-fine-tuning.md#prefix-tuning)
 - [ ] [Distillation](temas/11-fine-tuning.md#distillation)
-- [ ] ✅ [Synthetic data](temas/11-fine-tuning.md#synthetic-data)
+- [ ] [Synthetic data](temas/11-fine-tuning.md#synthetic-data) `visto`
 - [ ] [Continual learning](temas/11-fine-tuning.md#continual-learning)
 - [ ] [RLHF](temas/11-fine-tuning.md#rlhf)
 - [ ] [DPO](temas/11-fine-tuning.md#dpo)
@@ -242,7 +242,7 @@ Marque conforme avança. Para a trilha de estudo, um tema está "feito" quando v
 <details><summary>Step 12 · System design e infraestrutura (11)</summary>
 
 - [ ] [AI system design](temas/12-system-design-e-infra.md#ai-system-design)
-- [ ] ✅ [Model serving](temas/12-system-design-e-infra.md#model-serving)
+- [ ] [Model serving](temas/12-system-design-e-infra.md#model-serving) `visto`
 - [ ] [LLM gateway](temas/12-system-design-e-infra.md#llm-gateway)
 - [ ] [GPU](temas/12-system-design-e-infra.md#gpu)
 - [ ] [CUDA](temas/12-system-design-e-infra.md#cuda)

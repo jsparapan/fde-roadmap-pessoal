@@ -22,8 +22,8 @@ Template: [`templates/go-no-go.md`](../templates/go-no-go.md)
 
 **Essencial** (sem isso você trava neste passo):
 
-- [LLM evaluation](../temas/08-avaliacao-e-observabilidade.md#llm-evaluation) ✅: Métricas, benchmarks e métodos. A base para montar o golden dataset e o harness.
-- [Guardrails](../temas/09-seguranca-e-confianca.md#guardrails) ✅: Verificações antes e depois do modelo. Uma das camadas de controle compensatório.
+- [LLM evaluation](../temas/08-avaliacao-e-observabilidade.md#llm-evaluation) `visto`: Métricas, benchmarks e métodos. A base para montar o golden dataset e o harness.
+- [Guardrails](../temas/09-seguranca-e-confianca.md#guardrails) `visto`: Verificações antes e depois do modelo. Uma das camadas de controle compensatório.
 - [LLMOps](../temas/12-system-design-e-infra.md#llmops): Operar sistemas com LLM: versões de prompt, evals de regressão, custo. É o dia a dia do Passo 13.
 
 **Para aprofundar** (quando o caso pedir):

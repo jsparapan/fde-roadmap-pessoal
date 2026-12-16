@@ -24,25 +24,25 @@ Template: [`templates/ARD.md`](../templates/ARD.md)
 
 **Essencial** (sem isso você trava neste passo):
 
-- [Agent loop](../temas/06-agentes-e-ferramentas.md#agent-loop) ✅: Pensar, agir, observar, repetir. Entender o loop é entender os traces que você vai ler no hillclimbing.
-- [ReAct](../temas/06-agentes-e-ferramentas.md#react) ✅: Raciocínio intercalado com ações. O padrão mais comum.
+- [Agent loop](../temas/06-agentes-e-ferramentas.md#agent-loop) `visto`: Pensar, agir, observar, repetir. Entender o loop é entender os traces que você vai ler no hillclimbing.
+- [ReAct](../temas/06-agentes-e-ferramentas.md#react) `visto`: Raciocínio intercalado com ações. O padrão mais comum.
 - [Plan execute](../temas/06-agentes-e-ferramentas.md#plan-execute): Planejar tudo antes e executar depois. Mais previsível em processos longos.
-- [Human-in-the-loop](../temas/06-agentes-e-ferramentas.md#hitl) ✅: Pausar para aprovação humana em ações de risco ou irreversíveis. Obrigatório em setor regulado.
-- [Subagents](../temas/06-agentes-e-ferramentas.md#subagents) ✅: Um agente principal delega partes a subagentes com contexto limpo. Decisão de arquitetura do Passo 03.
+- [Human-in-the-loop](../temas/06-agentes-e-ferramentas.md#hitl) `visto`: Pausar para aprovação humana em ações de risco ou irreversíveis. Obrigatório em setor regulado.
+- [Subagents](../temas/06-agentes-e-ferramentas.md#subagents) `visto`: Um agente principal delega partes a subagentes com contexto limpo. Decisão de arquitetura do Passo 03.
 - [Prompt chaining](../temas/04-prompt-e-contexto.md#prompt-chaining): Quebrar a tarefa em chamadas encadeadas. Muitas vezes resolve sem precisar de um agente.
-- [Graph engineering](../temas/07-engenharia-agentica.md#graph-engineering) ✅: Modelar o fluxo como grafo de estados. Útil quando partes do processo são determinísticas.
-- [RAG](../temas/05-rag.md#rag) ✅: Buscar trechos relevantes e entregá-los ao modelo antes da resposta. Resolve "o modelo não conhece nossos dados".
-- [Agentic RAG](../temas/05-rag.md#agentic-rag) ✅: O agente decide quando, onde e quantas vezes buscar. Passo natural quando um RAG fixo não dá conta.
+- [Graph engineering](../temas/07-engenharia-agentica.md#graph-engineering) `visto`: Modelar o fluxo como grafo de estados. Útil quando partes do processo são determinísticas.
+- [RAG](../temas/05-rag.md#rag) `visto`: Buscar trechos relevantes e entregá-los ao modelo antes da resposta. Resolve "o modelo não conhece nossos dados".
+- [Agentic RAG](../temas/05-rag.md#agentic-rag) `visto`: O agente decide quando, onde e quantas vezes buscar. Passo natural quando um RAG fixo não dá conta.
 
 **Para aprofundar** (quando o caso pedir):
 
 - [Reflection](../temas/06-agentes-e-ferramentas.md#reflection)
-- [Multi agent](../temas/06-agentes-e-ferramentas.md#multi-agent) ✅
-- [Orchestration](../temas/06-agentes-e-ferramentas.md#orchestration) ✅
-- [Agent memory](../temas/06-agentes-e-ferramentas.md#agent-memory) ✅
+- [Multi agent](../temas/06-agentes-e-ferramentas.md#multi-agent) `visto`
+- [Orchestration](../temas/06-agentes-e-ferramentas.md#orchestration) `visto`
+- [Agent memory](../temas/06-agentes-e-ferramentas.md#agent-memory) `visto`
 - [A2A](../temas/06-agentes-e-ferramentas.md#a2a)
 - [Computer use](../temas/06-agentes-e-ferramentas.md#computer-use)
-- [Deep research](../temas/06-agentes-e-ferramentas.md#deep-research) ✅
+- [Deep research](../temas/06-agentes-e-ferramentas.md#deep-research) `visto`
 - [Loop engineering](../temas/07-engenharia-agentica.md#loop-engineering)
 - [Spec-driven development e planos](../temas/15-ai-sdlc.md#sdlc-sdd)
 

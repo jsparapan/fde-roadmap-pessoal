@@ -27,7 +27,7 @@ Desenhar o ciclo do agente (quando parar, como se recuperar de erro).
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (aprofundar), [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (aprofundar)
 
 <a id="graph-engineering"></a>
-### ✅ What is Graph Engineering?
+### What is Graph Engineering? `visto`
 
 [Ler](https://outcomeschool.com/blog/what-is-graph-engineering)
 
@@ -38,7 +38,7 @@ Modelar o fluxo como grafo de estados. Útil quando partes do processo são dete
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (essencial)
 
 <a id="langchain"></a>
-### ✅ How does LangChain work?
+### How does LangChain work? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-langchain-work)
 
@@ -47,7 +47,7 @@ Framework popular que você vai encontrar em clientes.
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (aprofundar)
 
 <a id="langgraph"></a>
-### ✅ How does LangGraph work?
+### How does LangGraph work? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-langgraph-work)
 

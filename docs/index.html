@@ -19,7 +19,7 @@ p{margin:0 0 10px;max-width:70ch}a{color:inherit}
 button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--or);outline-offset:2px}
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:4px 12px;border-radius:18px;border:1px solid var(--line);background:var(--card);font-size:14px;margin:0 6px 8px 0;cursor:pointer;color:var(--ink);text-align:left}
-.chip.v::after{content:"✓";font-weight:700;color:var(--sky)}.chip.done{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.v::after{content:"visto";font:600 11px/1 Inter,sans-serif;color:var(--soft);border:1px solid var(--line);border-radius:6px;padding:3px 5px}.chip.done.v::after{color:var(--bg);border-color:var(--bg)}.chip.done::before{content:"✓";font-weight:700}.chip.done{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .box{background:var(--card);border-radius:14px;padding:16px 18px;margin-bottom:12px}
 .box>b{display:block;font:600 14px Outfit,sans-serif;margin-bottom:6px}
 ul{padding-left:20px;margin:0}li{margin-bottom:6px}
@@ -247,7 +247,7 @@ function passo(i, scroll) {
     <div class="box"><b>Entregáveis</b><ul>${p.entregaveis.map(x => `<li>${esc(x)}</li>`).join("")}</ul>${p.template ? `<p style="margin:8px 0 0"><a href="${md("templates/" + p.template)}">Template: ${esc(p.template)}</a></p>` : ""}</div>
     <div class="pnav"><button type="button" id="pPrev">Anterior</button><button type="button" id="pNext">${cur === 12 ? "Voltar ao início" : "Próximo passo"}</button></div>
   </div><div>
-    <div class="box"><b>Essencial saber (clique para ver o resumo)</b>${p.essencial.map(chip).join("")}</div>
+    <div class="box"><b>Essencial saber (clique para ver o resumo)</b>${p.essencial.map(chip).join("")}<p class="muted" style="margin:6px 0 0">"visto" = apareceu na trilha que você estudou. Fundo escuro com ✓ = você marcou como dominado.</p></div>
     <div class="box"><b>Para aprofundar</b>${p.aprofundar.map(chip).join("")}</div>
     <div class="box"><b>Autoavaliação: eu consigo...</b>${ck}</div>
     <div class="box"><b>Perguntas para o cliente</b><ul>${p.perguntas.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
@@ -263,7 +263,7 @@ function topic(i) {
   const t = T[i];
   const list = arr => arr && arr.length ? arr.map(chip).join("") : `<span class="muted">Nenhum</span>`;
   $("drp").innerHTML = `<button type="button" class="x" id="drX" aria-label="Fechar">×</button>
-   <div class="muted">Step ${t.step} · ${esc(D.steps[t.step].titulo)}${t.visto ? " · ✓ já visto na trilha" : ""}</div>
+   <div class="muted">Step ${t.step} · ${esc(D.steps[t.step].titulo)}${t.visto ? " · visto na trilha" : ""}${S.temas[i] ? " · dominado" : ""}</div>
    <h2 id="drT">${esc(t.titulo)}</h2><p>${esc(t.resumo)}</p>
    <p><a class="btn" href="${esc(t.url)}">Ler o original</a>${t.video ? `<a class="btn o" href="${esc(t.video)}">Vídeo</a>` : ""}</p>
    <label class="chk"><input type="checkbox" data-t2="${i}" ${S.temas[i] ? "checked" : ""}><span>Dominei este tema</span></label>

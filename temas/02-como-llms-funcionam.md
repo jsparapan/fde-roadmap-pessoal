@@ -5,7 +5,7 @@
 [← Todos os temas](README.md) · [Fluxo de trabalho](../fluxo/README.md)
 
 <a id="generative-ai"></a>
-### ✅ What is Generative AI?
+### What is Generative AI? `visto`
 
 [Ler](https://outcomeschool.com/blog/what-is-generative-ai)
 
@@ -13,7 +13,7 @@ IA que produz conteúdo novo. Enquadramento geral para conversas com o negócio.
 
 
 <a id="llm"></a>
-### ✅ How does an LLM work?
+### How does an LLM work? `visto`
 
 [Ler](https://outcomeschool.com/blog/large-language-model-llm)
 
@@ -40,7 +40,7 @@ Como o modelo aprende o mundo a partir de texto. Explica o corte de conhecimento
 
 
 <a id="tokenization"></a>
-### ✅ Tokenization in LLMs
+### Tokenization in LLMs `visto`
 
 [Ler](https://outcomeschool.com/blog/tokenization-in-llms) · [Vídeo](https://www.youtube.com/watch?v=sK2s9I84EVI)
 
@@ -59,7 +59,7 @@ O algoritmo mais comum de tokenização. Explica por que português gasta mais t
 - **Pré-requisitos:** [Tokenization](02-como-llms-funcionam.md#tokenization)
 
 <a id="embeddings"></a>
-### ✅ What are Embeddings?
+### What are Embeddings? `visto`
 
 [Ler](https://outcomeschool.com/blog/what-are-embeddings) · [Vídeo](https://www.youtube.com/watch?v=LedXW6xl21s)
 
@@ -70,7 +70,7 @@ Significado virando vetor. Pré-requisito direto de busca semântica e RAG.
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (aprofundar)
 
 <a id="cosine"></a>
-### ✅ How does Cosine Similarity work?
+### How does Cosine Similarity work? `visto`
 
 [Ler](https://outcomeschool.com/blog/cosine-similarity)
 
@@ -116,7 +116,7 @@ Estratégias para escolher tokens. Ajuda a entender variação entre respostas.
 
 
 <a id="temperature"></a>
-### ✅ How does Temperature control LLM output?
+### How does Temperature control LLM output? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-temperature-control-llm-output)
 
@@ -163,7 +163,7 @@ Mostrar a resposta enquanto é gerada. Muda a percepção de latência do usuár
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (aprofundar)
 
 <a id="context-window"></a>
-### ✅ How does the Context Window work?
+### How does the Context Window work? `visto`
 
 [Ler](https://outcomeschool.com/blog/context-window) · [Vídeo](https://www.youtube.com/watch?v=CGIhxIaOg3M)
 
@@ -184,7 +184,7 @@ Informação no meio de contextos longos é mais esquecida. Motivo para não "jo
 - **Usado no fluxo:** [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (essencial)
 
 <a id="hallucination"></a>
-### ✅ Why Do LLMs Hallucinate? The Token-Level Explanation
+### Why Do LLMs Hallucinate? The Token-Level Explanation `visto`
 
 [Ler](https://outcomeschool.com/blog/why-do-llms-hallucinate-the-token-level-explanation)
 

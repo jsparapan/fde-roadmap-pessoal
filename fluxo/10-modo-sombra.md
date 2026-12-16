@@ -23,13 +23,13 @@
 **Essencial** (sem isso você trava neste passo):
 
 - [Shadow deployment](../temas/12-system-design-e-infra.md#shadow-deployment): Rodar o novo sistema em paralelo sem agir. É exatamente o Passo 10 do fluxo.
-- [Observability](../temas/08-avaliacao-e-observabilidade.md#observability) ✅: Traces, spans e métricas. Sem isso não dá para ler o que o agente fez nem fazer hillclimbing.
+- [Observability](../temas/08-avaliacao-e-observabilidade.md#observability) `visto`: Traces, spans e métricas. Sem isso não dá para ler o que o agente fez nem fazer hillclimbing.
 - [Agent evaluation](../temas/08-avaliacao-e-observabilidade.md#agent-evaluation): Avaliar resultado final e trajetória (ferramentas certas, ordem certa).
 - [Drift](../temas/08-avaliacao-e-observabilidade.md#drift): Os dados mudam ou a regra muda. Explica por que o agente piora sozinho e por que monitorar sempre.
 
 **Para aprofundar** (quando o caso pedir):
 
-- [LLM routing](../temas/03-escolha-de-modelo.md#llm-routing) ✅
+- [LLM routing](../temas/03-escolha-de-modelo.md#llm-routing) `visto`
 - [Prefill decode](../temas/10-latencia-e-custo.md#prefill-decode)
 - [Inference optimization](../temas/10-latencia-e-custo.md#inference-optimization)
 - [Custo e tokens de agentes de código](../temas/15-ai-sdlc.md#sdlc-custo)

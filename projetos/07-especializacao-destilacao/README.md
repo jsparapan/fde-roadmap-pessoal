@@ -19,7 +19,7 @@ Decidir com dados quando fine-tuning compensa: gerar rótulos com o modelo grand
 
 ## Temas que você vai aplicar
 
-[Distillation](../../temas/11-fine-tuning.md#distillation), [SLM](../../temas/03-escolha-de-modelo.md#slm), [Fine tuning](../../temas/11-fine-tuning.md#fine-tuning) ✅, [LoRA](../../temas/11-fine-tuning.md#lora) ✅, [QLoRA](../../temas/11-fine-tuning.md#qlora) ✅, [Synthetic data](../../temas/11-fine-tuning.md#synthetic-data) ✅, [Quantization](../../temas/10-latencia-e-custo.md#quantization) ✅, [GGUF](../../temas/10-latencia-e-custo.md#gguf) ✅, [Ollama](../../temas/10-latencia-e-custo.md#ollama) ✅, [vLLM](../../temas/10-latencia-e-custo.md#vllm) ✅, [RAG vs fine-tuning](../../temas/11-fine-tuning.md#rag-vs-ft) ✅
+[Distillation](../../temas/11-fine-tuning.md#distillation), [SLM](../../temas/03-escolha-de-modelo.md#slm), [Fine tuning](../../temas/11-fine-tuning.md#fine-tuning) `visto`, [LoRA](../../temas/11-fine-tuning.md#lora) `visto`, [QLoRA](../../temas/11-fine-tuning.md#qlora) `visto`, [Synthetic data](../../temas/11-fine-tuning.md#synthetic-data) `visto`, [Quantization](../../temas/10-latencia-e-custo.md#quantization) `visto`, [GGUF](../../temas/10-latencia-e-custo.md#gguf) `visto`, [Ollama](../../temas/10-latencia-e-custo.md#ollama) `visto`, [vLLM](../../temas/10-latencia-e-custo.md#vllm) `visto`, [RAG vs fine-tuning](../../temas/11-fine-tuning.md#rag-vs-ft) `visto`
 
 ## Dados
 

@@ -27,8 +27,8 @@ Template: [`templates/runbook.md`](../templates/runbook.md)
 
 - [Agent security](../temas/09-seguranca-e-confianca.md#agent-security): Sandbox, menor privilégio e ferramentas confiáveis. Corresponde ao desenho do runtime e das permissões.
 - [Prompt injection](../temas/09-seguranca-e-confianca.md#prompt-injection): Instruções maliciosas escondidas em dados. O maior risco quando o agente lê e-mails, documentos ou páginas.
-- [Guardrails](../temas/09-seguranca-e-confianca.md#guardrails) ✅: Verificações antes e depois do modelo. Uma das camadas de controle compensatório.
-- [Model serving](../temas/12-system-design-e-infra.md#model-serving) ✅: Colocar um modelo atrás de uma API confiável e escalável.
+- [Guardrails](../temas/09-seguranca-e-confianca.md#guardrails) `visto`: Verificações antes e depois do modelo. Uma das camadas de controle compensatório.
+- [Model serving](../temas/12-system-design-e-infra.md#model-serving) `visto`: Colocar um modelo atrás de uma API confiável e escalável.
 - [LLM gateway](../temas/12-system-design-e-infra.md#llm-gateway): Uma porta única para modelos: roteamento, limites, custos e logs. Peça típica da plataforma compartilhada.
 - [Prompt caching](../temas/04-prompt-e-contexto.md#prompt-caching): Reaproveitar a parte fixa do prompt entre chamadas. Corta custo e latência com quase nenhum esforço.
 - [Segurança de agentes de código](../temas/15-ai-sdlc.md#sdlc-seguranca): Sandboxes, políticas, credenciais de curta duração, guias de segurança para agentes de código e planejamento pós-quântico. Para o FDE: Times de segurança do cliente vão perguntar como você roda agentes no ambiente deles.

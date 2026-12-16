@@ -5,7 +5,7 @@
 [← Todos os temas](README.md) · [Fluxo de trabalho](../fluxo/README.md)
 
 <a id="guardrails"></a>
-### ✅ How do LLM Guardrails work?
+### How do LLM Guardrails work? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-do-llm-guardrails-work)
 

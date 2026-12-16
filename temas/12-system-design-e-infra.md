@@ -13,7 +13,7 @@ Guia passo a passo de desenho de sistemas de IA, do mesmo autor. Base para a ent
 
 
 <a id="model-serving"></a>
-### ✅ How does Model Serving work?
+### How does Model Serving work? `visto`
 
 [Ler](https://outcomeschool.com/blog/model-serving)
 

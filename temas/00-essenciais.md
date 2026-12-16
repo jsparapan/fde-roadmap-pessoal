@@ -5,7 +5,7 @@
 [← Todos os temas](README.md) · [Fluxo de trabalho](../fluxo/README.md)
 
 <a id="seis-palavras"></a>
-### ✅ AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization
+### AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization `visto`
 
 [Ler](https://www.youtube.com/watch?v=lnfWvX66FUk)
 

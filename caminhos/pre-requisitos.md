@@ -359,7 +359,7 @@ flowchart LR
 Você já estudou boa parte da teoria. A ordem abaixo prioriza o que falta para **conduzir** um projeto, intercalando com os projetos:
 
 0. Step 15 (AI SDLC): qualidade no harness, verificação e revisão → montar a **P0** (bancada), que você usa em todos os outros projetos.
-1. Revisão rápida dos steps 0, 2 e 4 (os ✅) → começar o **P1**.
+1. Revisão rápida dos steps 0, 2 e 4 (os marcados `visto`) → começar o **P1**.
 2. Step 8 (avaliação) a fundo, junto com o P1: é a maior lacuna de quem só estudou.
 3. Step 6 (agentes, MCP) + text-to-SQL → **P2**.
 4. Step 5 (RAG avançado) → **P3**.

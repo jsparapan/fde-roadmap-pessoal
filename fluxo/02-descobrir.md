@@ -25,16 +25,16 @@ Template: [`templates/ARD.md`](../templates/ARD.md)
 
 - [Confusion matrix](../temas/01-ml-essencial.md#confusion-matrix): Tabela de acertos e erros por tipo. É a forma mais clara de mostrar ao cliente onde o agente erra.
 - [Precision/recall](../temas/01-ml-essencial.md#precision-recall): Falso alarme vs erro que passou. Em setor regulado, deixar passar costuma custar mais: isso define o peso dos seus corretores.
-- [LLM evaluation](../temas/08-avaliacao-e-observabilidade.md#llm-evaluation) ✅: Métricas, benchmarks e métodos. A base para montar o golden dataset e o harness.
-- [Hallucination](../temas/02-como-llms-funcionam.md#hallucination) ✅: Por que o modelo inventa com confiança. Você vai explicar isso em toda primeira reunião.
-- [Context window](../temas/02-como-llms-funcionam.md#context-window) ✅: Quanto texto o modelo vê de uma vez. Define se cabe o documento inteiro ou se precisa de RAG.
+- [LLM evaluation](../temas/08-avaliacao-e-observabilidade.md#llm-evaluation) `visto`: Métricas, benchmarks e métodos. A base para montar o golden dataset e o harness.
+- [Hallucination](../temas/02-como-llms-funcionam.md#hallucination) `visto`: Por que o modelo inventa com confiança. Você vai explicar isso em toda primeira reunião.
+- [Context window](../temas/02-como-llms-funcionam.md#context-window) `visto`: Quanto texto o modelo vê de uma vez. Define se cabe o documento inteiro ou se precisa de RAG.
 - [Entender bases de código e legado](../temas/15-ai-sdlc.md#sdlc-conhecimento-codigo): Grafos de código, busca semântica entre repositórios, mapas interativos e arqueologia de sistemas antigos para dar base ao agente. Para o FDE: No Passo 02 você precisa entender sistemas do cliente rápido, muitas vezes legados sem documentação.
 
 **Para aprofundar** (quando o caso pedir):
 
 - [Text-to-SQL](../temas/05-rag.md#text-to-sql)
-- [OCR](../temas/05-rag.md#ocr) ✅
-- [Multimodal](../temas/03-escolha-de-modelo.md#multimodal) ✅
+- [OCR](../temas/05-rag.md#ocr) `visto`
+- [Multimodal](../temas/03-escolha-de-modelo.md#multimodal) `visto`
 - [Int customer](../temas/14-entrevistas.md#int-customer)
 - [Contexto para agentes de código](../temas/15-ai-sdlc.md#sdlc-contexto)
 

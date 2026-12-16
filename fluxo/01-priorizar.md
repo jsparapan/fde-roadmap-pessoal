@@ -27,11 +27,11 @@ Template: [`templates/checklist-priorizacao.md`](../templates/checklist-prioriza
 
 **Essencial** (sem isso você trava neste passo):
 
-- [As seis palavras](../temas/00-essenciais.md#seis-palavras) ✅: Vídeo-mapa dos seis conceitos. Serve para você conseguir explicar cada um em uma frase e dizer quando ele entra na solução.
-- [LLM vs agent](../temas/06-agentes-e-ferramentas.md#llm-vs-agent) ✅: Quando uma chamada basta e quando precisa de agente. É o Portão 1 do fluxo.
+- [As seis palavras](../temas/00-essenciais.md#seis-palavras) `visto`: Vídeo-mapa dos seis conceitos. Serve para você conseguir explicar cada um em uma frase e dizer quando ele entra na solução.
+- [LLM vs agent](../temas/06-agentes-e-ferramentas.md#llm-vs-agent) `visto`: Quando uma chamada basta e quando precisa de agente. É o Portão 1 do fluxo.
 - [Agent vs chatbot](../temas/06-agentes-e-ferramentas.md#agent-vs-chatbot): Conversar vs agir. Muitos pedidos de "chatbot" são na verdade agentes, e vice-versa.
 - [Prompt chaining](../temas/04-prompt-e-contexto.md#prompt-chaining): Quebrar a tarefa em chamadas encadeadas. Muitas vezes resolve sem precisar de um agente.
-- [RAG vs fine-tuning](../temas/11-fine-tuning.md#rag-vs-ft) ✅: RAG para conhecimento que muda; fine-tuning para comportamento estável. Pergunta clássica da primeira reunião.
+- [RAG vs fine-tuning](../temas/11-fine-tuning.md#rag-vs-ft) `visto`: RAG para conhecimento que muda; fine-tuning para comportamento estável. Pergunta clássica da primeira reunião.
 - [SLM](../temas/03-escolha-de-modelo.md#slm): Modelos pequenos, baratos e rápidos. Bons para classificação e roteamento, e para rodar no ambiente do cliente.
 - [LRM](../temas/03-escolha-de-modelo.md#lrm): Modelos que "pensam" antes de responder. Melhores em julgamento com várias etapas, mais caros e lentos.
 - [Supervisionado](../temas/01-ml-essencial.md#supervisionado): Com rótulo vs sem rótulo. No mundo FDE: se o cliente tem histórico rotulado, talvez um classificador simples bata um agente.
@@ -39,8 +39,8 @@ Template: [`templates/checklist-priorizacao.md`](../templates/checklist-prioriza
 
 **Para aprofundar** (quando o caso pedir):
 
-- [Agentic vs generative](../temas/06-agentes-e-ferramentas.md#agentic-vs-generative) ✅
-- [LLM routing](../temas/03-escolha-de-modelo.md#llm-routing) ✅
+- [Agentic vs generative](../temas/06-agentes-e-ferramentas.md#agentic-vs-generative) `visto`
+- [LLM routing](../temas/03-escolha-de-modelo.md#llm-routing) `visto`
 - [Test time compute](../temas/03-escolha-de-modelo.md#test-time-compute)
 - [Int customer](../temas/14-entrevistas.md#int-customer)
 - [Developer experience, plataformas e portais](../temas/15-ai-sdlc.md#sdlc-devex)

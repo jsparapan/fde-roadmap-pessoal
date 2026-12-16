@@ -72,7 +72,7 @@ flowchart LR
 ## Meu ponto de partida
 
 - 5 anos desenvolvendo software (principalmente PHP + MySQL; também APIs em Node, Java Spring e Python) e 3 anos como analytics engineer.
-- Já estudei a [trilha de Engenharia de IA da Jornada de Dados](https://github.com/caio-moliveira/ai-engineer-roadmap): fundamentos de LLM, RAG, agentes com LangGraph, MCP, OCR, fine-tuning e modelos de decisão. Por isso 61 dos 211 temas do roadmap estão marcados com ✅.
+- Já estudei a [trilha de Engenharia de IA da Jornada de Dados](https://github.com/caio-moliveira/ai-engineer-roadmap): fundamentos de LLM, RAG, agentes com LangGraph, MCP, OCR, fine-tuning e modelos de decisão. Por isso 61 dos 211 temas do roadmap estão marcados como `visto` (estudados, não necessariamente dominados).
 - **Lacuna principal:** nunca implementei de ponta a ponta. O que falta não é teoria, é prática e a parte "forward deployed": descoberta com o cliente, disciplina de evals, modo sombra, go-live e operação.
 - Plano: P0 (bancada) e depois P1 → P5 em ordem; em seguida uma especialização (P6, P7 ou AI SDLC).
 

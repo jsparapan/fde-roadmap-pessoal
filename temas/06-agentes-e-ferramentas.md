@@ -5,7 +5,7 @@
 [← Todos os temas](README.md) · [Fluxo de trabalho](../fluxo/README.md)
 
 <a id="ai-agent"></a>
-### ✅ What is an AI Agent? How It Works
+### What is an AI Agent? How It Works `visto`
 
 [Ler](https://outcomeschool.com/blog/ai-agent)
 
@@ -16,7 +16,7 @@ Um LLM que decide, num loop, quais ferramentas usar até concluir uma tarefa.
 - **Pratique em:** [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
 
 <a id="agentic-vs-generative"></a>
-### ✅ What is Agentic AI? Agentic AI vs Generative AI Explained
+### What is Agentic AI? Agentic AI vs Generative AI Explained `visto`
 
 [Ler](https://outcomeschool.com/blog/agentic-ai-vs-generative-ai)
 
@@ -25,7 +25,7 @@ Gerar conteúdo vs executar tarefas. Ajuda a calibrar a expectativa do cliente.
 - **Usado no fluxo:** [01 · Priorizar o caso de uso](../fluxo/01-priorizar.md) (aprofundar)
 
 <a id="llm-vs-agent"></a>
-### ✅ LLM vs AI Agent
+### LLM vs AI Agent `visto`
 
 [Ler](https://outcomeschool.com/blog/llm-vs-ai-agent)
 
@@ -44,7 +44,7 @@ Conversar vs agir. Muitos pedidos de "chatbot" são na verdade agentes, e vice-v
 - **Usado no fluxo:** [01 · Priorizar o caso de uso](../fluxo/01-priorizar.md) (essencial)
 
 <a id="function-calling"></a>
-### ✅ How does Function Calling work in LLMs?
+### How does Function Calling work in LLMs? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms)
 
@@ -68,7 +68,7 @@ Forçar a saída a seguir um schema. Garante saída estruturada e verificável.
 - **Pratique em:** [Triagem de mensagens de clientes](../projetos/01-triagem-de-mensagens/README.md), [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
 
 <a id="agent-loop"></a>
-### ✅ What is an AI Agent Loop?
+### What is an AI Agent Loop? `visto`
 
 [Ler](https://outcomeschool.com/blog/ai-agent-loop)
 
@@ -80,7 +80,7 @@ Pensar, agir, observar, repetir. Entender o loop é entender os traces que você
 - **Pratique em:** [Analista de dados conversacional (text-to-SQL + MCP)](../projetos/02-analista-de-dados-conversacional/README.md), [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
 
 <a id="react"></a>
-### ✅ What is a ReAct Agent?
+### What is a ReAct Agent? `visto`
 
 [Ler](https://outcomeschool.com/blog/react-agent)
 
@@ -114,7 +114,7 @@ O agente revisa o próprio trabalho. Uma forma automática de maker-checker.
 - **Pratique em:** [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
 
 <a id="hitl"></a>
-### ✅ How do Human-in-the-Loop agents work?
+### How do Human-in-the-Loop agents work? `visto`
 
 [Ler](https://outcomeschool.com/blog/human-in-the-loop-agents)
 
@@ -126,7 +126,7 @@ Pausar para aprovação humana em ações de risco ou irreversíveis. Obrigatór
 - **Pratique em:** [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
 
 <a id="agent-memory"></a>
-### ✅ How does AI Agent Memory work?
+### How does AI Agent Memory work? `visto`
 
 [Ler](https://outcomeschool.com/blog/ai-agent-memory)
 
@@ -144,7 +144,7 @@ Um exemplo concreto de memória em produto. Leitura leve.
 
 
 <a id="mcp"></a>
-### ✅ What is MCP (Model Context Protocol)?
+### What is MCP (Model Context Protocol)? `visto`
 
 [Ler](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol)
 
@@ -167,7 +167,7 @@ Por que não expor a API crua: ferramentas devem ser desenhadas por tarefa, não
 - **Pratique em:** [Analista de dados conversacional (text-to-SQL + MCP)](../projetos/02-analista-de-dados-conversacional/README.md), [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
 
 <a id="agent-skills"></a>
-### ✅ What are Agent Skills?
+### What are Agent Skills? `visto`
 
 [Ler](https://outcomeschool.com/blog/what-are-agent-skills)
 
@@ -187,7 +187,7 @@ Formato aberto para conhecimento consumido por agentes. Leitura de atualização
 
 
 <a id="multi-agent"></a>
-### ✅ What are Multi-Agent Systems?
+### What are Multi-Agent Systems? `visto`
 
 [Ler](https://outcomeschool.com/blog/multi-agent-systems)
 
@@ -198,7 +198,7 @@ Vários agentes colaborando. Só use quando um agente com boas ferramentas não 
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (aprofundar)
 
 <a id="subagents"></a>
-### ✅ What are AI SubAgents?
+### What are AI SubAgents? `visto`
 
 [Ler](https://outcomeschool.com/blog/ai-subagents)
 
@@ -230,7 +230,7 @@ Protocolo para agentes de sistemas diferentes conversarem. Relevante em empresas
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (aprofundar)
 
 <a id="orchestration"></a>
-### ✅ What is AI Orchestration?
+### What is AI Orchestration? `visto`
 
 [Ler](https://outcomeschool.com/blog/ai-orchestration)
 
@@ -260,7 +260,7 @@ Agentes que navegam na web. Mesmo papel do anterior para sistemas web.
 - **Pré-requisitos:** [Computer use](06-agentes-e-ferramentas.md#computer-use)
 
 <a id="deep-research"></a>
-### ✅ How does a deep research agent work?
+### How does a deep research agent work? `visto`
 
 [Ler](https://outcomeschool.com/blog/deep-research-agent)
 

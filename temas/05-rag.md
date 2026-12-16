@@ -5,7 +5,7 @@
 [← Todos os temas](README.md) · [Fluxo de trabalho](../fluxo/README.md)
 
 <a id="rag"></a>
-### ✅ How does RAG work?
+### How does RAG work? `visto`
 
 [Ler](https://outcomeschool.com/blog/retrieval-augmented-generation-rag)
 
@@ -17,7 +17,7 @@ Buscar trechos relevantes e entregá-los ao modelo antes da resposta. Resolve "o
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
 
 <a id="embedding-model"></a>
-### ✅ How does an embedding model work?
+### How does an embedding model work? `visto`
 
 [Ler](https://outcomeschool.com/blog/embedding-model)
 
@@ -27,7 +27,7 @@ O modelo que gera os vetores. Escolher bem (idioma, domínio) muda a qualidade d
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
 
 <a id="vector-db"></a>
-### ✅ How does a Vector Database work?
+### How does a Vector Database work? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-a-vector-database-work)
 
@@ -57,7 +57,7 @@ O índice ANN mais usado. Útil para ajustar performance de busca.
 - **Pré-requisitos:** [ANN](05-rag.md#ann)
 
 <a id="semantic-search"></a>
-### ✅ How does Semantic Search work?
+### How does Semantic Search work? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-semantic-search-work)
 
@@ -76,7 +76,7 @@ Buscar por significado, não por palavra exata.
 - **Desbloqueia:** [BM25](05-rag.md#bm25)
 
 <a id="bm25"></a>
-### ✅ How does BM25 work?
+### How does BM25 work? `visto`
 
 [Ler](https://outcomeschool.com/blog/bm25)
 
@@ -87,7 +87,7 @@ O ranqueamento clássico por palavra-chave. Metade da busca híbrida.
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
 
 <a id="sparse-dense"></a>
-### ✅ How do sparse and dense embeddings differ?
+### How do sparse and dense embeddings differ? `visto`
 
 [Ler](https://outcomeschool.com/blog/sparse-vs-dense-embeddings)
 
@@ -97,7 +97,7 @@ Vetores de palavras vs vetores de significado. Você tem script disso na trilha.
 - **Desbloqueia:** [Hybrid search](05-rag.md#hybrid-search)
 
 <a id="hybrid-search"></a>
-### ✅ How does Hybrid Search work?
+### How does Hybrid Search work? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-hybrid-search-work)
 
@@ -109,7 +109,7 @@ Combinar palavra-chave e semântica. Costuma ser o melhor padrão inicial em dad
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
 
 <a id="reranker"></a>
-### ✅ How does a Reranker work?
+### How does a Reranker work? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-a-reranker-work)
 
@@ -121,7 +121,7 @@ Um segundo modelo reordena os candidatos. Um dos ganhos mais baratos de qualidad
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
 
 <a id="ocr"></a>
-### ✅ How does OCR with Deep Learning work?
+### How does OCR with Deep Learning work? `visto`
 
 [Ler](https://outcomeschool.com/blog/optical-character-recognition-ocr)
 
@@ -131,7 +131,7 @@ Extrair texto de imagens e PDFs escaneados. Muito dado de cliente regulado ainda
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
 
 <a id="chunking"></a>
-### ✅ How to Chunk Documents for RAG?
+### How to Chunk Documents for RAG? `visto`
 
 [Ler](https://outcomeschool.com/blog/chunking-strategies-for-rag)
 
@@ -211,7 +211,7 @@ Reaproveitar respostas para perguntas parecidas. Corta custo, mas exige cuidado 
 - **Pratique em:** [Produção e operação da plataforma Aurora](../projetos/05-producao-e-operacao/README.md)
 
 <a id="agentic-rag"></a>
-### ✅ What is Agentic RAG?
+### What is Agentic RAG? `visto`
 
 [Ler](https://outcomeschool.com/blog/agentic-rag) · [Vídeo](https://www.youtube.com/watch?v=6nSegpuWJVw)
 
@@ -221,7 +221,7 @@ O agente decide quando, onde e quantas vezes buscar. Passo natural quando um RAG
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (essencial)
 
 <a id="graphrag"></a>
-### ✅ What is GraphRAG?
+### What is GraphRAG? `visto`
 
 [Ler](https://outcomeschool.com/blog/graphrag)
 

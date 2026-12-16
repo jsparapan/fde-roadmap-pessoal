@@ -25,9 +25,9 @@ Template: [`templates/runbook.md`](../templates/runbook.md)
 
 **Essencial** (sem isso você trava neste passo):
 
-- [Human-in-the-loop](../temas/06-agentes-e-ferramentas.md#hitl) ✅: Pausar para aprovação humana em ações de risco ou irreversíveis. Obrigatório em setor regulado.
-- [Guardrails](../temas/09-seguranca-e-confianca.md#guardrails) ✅: Verificações antes e depois do modelo. Uma das camadas de controle compensatório.
-- [LLM routing](../temas/03-escolha-de-modelo.md#llm-routing) ✅: Mandar cada pedido para o modelo certo (barato quando dá, forte quando precisa). Alavanca de custo em produção.
+- [Human-in-the-loop](../temas/06-agentes-e-ferramentas.md#hitl) `visto`: Pausar para aprovação humana em ações de risco ou irreversíveis. Obrigatório em setor regulado.
+- [Guardrails](../temas/09-seguranca-e-confianca.md#guardrails) `visto`: Verificações antes e depois do modelo. Uma das camadas de controle compensatório.
+- [LLM routing](../temas/03-escolha-de-modelo.md#llm-routing) `visto`: Mandar cada pedido para o modelo certo (barato quando dá, forte quando precisa). Alavanca de custo em produção.
 
 **Para aprofundar** (quando o caso pedir):
 

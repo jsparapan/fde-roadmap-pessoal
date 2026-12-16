@@ -27,7 +27,7 @@ Ler o prompt vs gerar a resposta: duas fases com custos diferentes. Explica o te
 - **Pratique em:** [Produção e operação da plataforma Aurora](../projetos/05-producao-e-operacao/README.md)
 
 <a id="gpu-memory"></a>
-### ✅ How does an LLM use GPU memory?
+### How does an LLM use GPU memory? `visto`
 
 [Ler](https://outcomeschool.com/blog/llm-gpu-memory)
 
@@ -85,7 +85,7 @@ Separar as duas fases em máquinas diferentes. Tema de infra avançada.
 - **Pré-requisitos:** [Prefill decode](10-latencia-e-custo.md#prefill-decode)
 
 <a id="quantization"></a>
-### ✅ How does Model Quantization work?
+### How does Model Quantization work? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-model-quantization-work)
 
@@ -96,7 +96,7 @@ Usar números menores nos pesos para caber em menos memória. Troca um pouco de 
 - **Pratique em:** [Especialização: destilar a triagem num modelo pequeno](../projetos/07-especializacao-destilacao/README.md)
 
 <a id="gguf"></a>
-### ✅ How does GGUF work?
+### How does GGUF work? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-gguf-work)
 
@@ -107,7 +107,7 @@ Formato de modelo quantizado para rodar localmente. Você usou na trilha de fine
 - **Pratique em:** [Especialização: destilar a triagem num modelo pequeno](../projetos/07-especializacao-destilacao/README.md)
 
 <a id="llama-cpp"></a>
-### ✅ How does llama.cpp run LLMs on everyday hardware?
+### How does llama.cpp run LLMs on everyday hardware? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-llama-cpp-run-llms-on-everyday-hardware)
 
@@ -117,7 +117,7 @@ Rodar modelos em CPU e máquinas comuns. Útil para demos on-premises.
 - **Desbloqueia:** [Ollama](10-latencia-e-custo.md#ollama)
 
 <a id="ollama"></a>
-### ✅ How does Ollama work?
+### How does Ollama work? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-ollama-work)
 
@@ -127,7 +127,7 @@ Jeito simples de rodar modelos abertos localmente.
 - **Pratique em:** [Especialização: destilar a triagem num modelo pequeno](../projetos/07-especializacao-destilacao/README.md)
 
 <a id="vllm"></a>
-### ✅ How does vLLM work?
+### How does vLLM work? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-vllm-work)
 

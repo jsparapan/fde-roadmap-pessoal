@@ -24,23 +24,23 @@
 
 **Essencial** (sem isso você trava neste passo):
 
-- [Function calling](../temas/06-agentes-e-ferramentas.md#function-calling) ✅: O modelo pede para chamar uma função com argumentos estruturados. É a base de toda ferramenta.
-- [MCP](../temas/06-agentes-e-ferramentas.md#mcp) ✅: Protocolo padrão para ligar agentes a sistemas. No fluxo da Anthropic, um servidor MCP por sistema do cliente.
+- [Function calling](../temas/06-agentes-e-ferramentas.md#function-calling) `visto`: O modelo pede para chamar uma função com argumentos estruturados. É a base de toda ferramenta.
+- [MCP](../temas/06-agentes-e-ferramentas.md#mcp) `visto`: Protocolo padrão para ligar agentes a sistemas. No fluxo da Anthropic, um servidor MCP por sistema do cliente.
 - [MCP vs API](../temas/06-agentes-e-ferramentas.md#mcp-vs-api): Por que não expor a API crua: ferramentas devem ser desenhadas por tarefa, não por endpoint.
-- [Agent skills](../temas/06-agentes-e-ferramentas.md#agent-skills) ✅: Pacotes de instruções e scripts que o agente carrega quando precisa. Uma das peças que você ajusta no hillclimbing.
+- [Agent skills](../temas/06-agentes-e-ferramentas.md#agent-skills) `visto`: Pacotes de instruções e scripts que o agente carrega quando precisa. Uma das peças que você ajusta no hillclimbing.
 - [Constrained decoding](../temas/06-agentes-e-ferramentas.md#constrained-decoding): Forçar a saída a seguir um schema. Garante saída estruturada e verificável.
 - [Agent security](../temas/09-seguranca-e-confianca.md#agent-security): Sandbox, menor privilégio e ferramentas confiáveis. Corresponde ao desenho do runtime e das permissões.
-- [Observability](../temas/08-avaliacao-e-observabilidade.md#observability) ✅: Traces, spans e métricas. Sem isso não dá para ler o que o agente fez nem fazer hillclimbing.
+- [Observability](../temas/08-avaliacao-e-observabilidade.md#observability) `visto`: Traces, spans e métricas. Sem isso não dá para ler o que o agente fez nem fazer hillclimbing.
 - [Cloud vs device](../temas/12-system-design-e-infra.md#cloud-vs-device): Onde o modelo roda e por quê. Entra na decisão de hospedagem do Passo 04.
 - [Segurança de agentes de código](../temas/15-ai-sdlc.md#sdlc-seguranca): Sandboxes, políticas, credenciais de curta duração, guias de segurança para agentes de código e planejamento pós-quântico. Para o FDE: Times de segurança do cliente vão perguntar como você roda agentes no ambiente deles.
 
 **Para aprofundar** (quando o caso pedir):
 
 - [LLM gateway](../temas/12-system-design-e-infra.md#llm-gateway)
-- [Model serving](../temas/12-system-design-e-infra.md#model-serving) ✅
+- [Model serving](../temas/12-system-design-e-infra.md#model-serving) `visto`
 - [LLMOps](../temas/12-system-design-e-infra.md#llmops)
-- [vLLM](../temas/10-latencia-e-custo.md#vllm) ✅
-- [GPU memory](../temas/10-latencia-e-custo.md#gpu-memory) ✅
+- [vLLM](../temas/10-latencia-e-custo.md#vllm) `visto`
+- [GPU memory](../temas/10-latencia-e-custo.md#gpu-memory) `visto`
 - [Developer experience, plataformas e portais](../temas/15-ai-sdlc.md#sdlc-devex)
 - [Software factories](../temas/15-ai-sdlc.md#sdlc-fabrica)
 

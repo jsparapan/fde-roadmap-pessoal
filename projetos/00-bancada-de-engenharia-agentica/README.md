@@ -20,7 +20,7 @@ O FDE entrega protótipo em dias porque domina o próprio AI SDLC. Esta bancada 
 
 ## Temas que você vai aplicar
 
-[Claude code](../../temas/07-engenharia-agentica.md#claude-code), [Harness](../../temas/07-engenharia-agentica.md#harness), [Agent skills](../../temas/06-agentes-e-ferramentas.md#agent-skills) ✅, [Qualidade embutida no harness](../../temas/15-ai-sdlc.md#sdlc-harness-qualidade), [Verificação do que o agente produz](../../temas/15-ai-sdlc.md#sdlc-verificacao), [Revisão de código na era agêntica](../../temas/15-ai-sdlc.md#sdlc-revisao), [Contexto para agentes de código](../../temas/15-ai-sdlc.md#sdlc-contexto), [Skills, mods e plugins](../../temas/15-ai-sdlc.md#sdlc-skills-mods), [Custo e tokens de agentes de código](../../temas/15-ai-sdlc.md#sdlc-custo), [Sessões paralelas e controle de versão](../../temas/15-ai-sdlc.md#sdlc-paralelismo), [Segurança de agentes de código](../../temas/15-ai-sdlc.md#sdlc-seguranca)
+[Claude code](../../temas/07-engenharia-agentica.md#claude-code), [Harness](../../temas/07-engenharia-agentica.md#harness), [Agent skills](../../temas/06-agentes-e-ferramentas.md#agent-skills) `visto`, [Qualidade embutida no harness](../../temas/15-ai-sdlc.md#sdlc-harness-qualidade), [Verificação do que o agente produz](../../temas/15-ai-sdlc.md#sdlc-verificacao), [Revisão de código na era agêntica](../../temas/15-ai-sdlc.md#sdlc-revisao), [Contexto para agentes de código](../../temas/15-ai-sdlc.md#sdlc-contexto), [Skills, mods e plugins](../../temas/15-ai-sdlc.md#sdlc-skills-mods), [Custo e tokens de agentes de código](../../temas/15-ai-sdlc.md#sdlc-custo), [Sessões paralelas e controle de versão](../../temas/15-ai-sdlc.md#sdlc-paralelismo), [Segurança de agentes de código](../../temas/15-ai-sdlc.md#sdlc-seguranca)
 
 ## Dados
 

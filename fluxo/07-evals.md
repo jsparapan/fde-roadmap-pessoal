@@ -24,17 +24,17 @@
 
 **Essencial** (sem isso você trava neste passo):
 
-- [LLM evaluation](../temas/08-avaliacao-e-observabilidade.md#llm-evaluation) ✅: Métricas, benchmarks e métodos. A base para montar o golden dataset e o harness.
-- [LLM as judge](../temas/08-avaliacao-e-observabilidade.md#llm-as-judge) ✅: Um modelo corrige outro usando uma rubrica. Para casos de julgamento onde não há resposta exata.
+- [LLM evaluation](../temas/08-avaliacao-e-observabilidade.md#llm-evaluation) `visto`: Métricas, benchmarks e métodos. A base para montar o golden dataset e o harness.
+- [LLM as judge](../temas/08-avaliacao-e-observabilidade.md#llm-as-judge) `visto`: Um modelo corrige outro usando uma rubrica. Para casos de julgamento onde não há resposta exata.
 - [Agent evaluation](../temas/08-avaliacao-e-observabilidade.md#agent-evaluation): Avaliar resultado final e trajetória (ferramentas certas, ordem certa).
 - [Train/val/test split](../temas/01-ml-essencial.md#split): Separar dados para não se enganar. É a mesma ideia do conjunto de avaliação "guardado" que nunca entra no hillclimbing.
 - [Precision/recall](../temas/01-ml-essencial.md#precision-recall): Falso alarme vs erro que passou. Em setor regulado, deixar passar costuma custar mais: isso define o peso dos seus corretores.
-- [RAG evaluation](../temas/08-avaliacao-e-observabilidade.md#rag-evaluation) ✅: Avaliar busca e resposta separadamente. Você viu RAGAS na trilha.
+- [RAG evaluation](../temas/08-avaliacao-e-observabilidade.md#rag-evaluation) `visto`: Avaliar busca e resposta separadamente. Você viu RAGAS na trilha.
 - [Verificação do que o agente produz](../temas/15-ai-sdlc.md#sdlc-verificacao): Testes baseados em propriedades, testes diferenciais e verificação formal como formas de checar código gerado sem ler cada linha. Para o FDE: É o mesmo raciocínio dos evals do Passo 07, aplicado ao código que você escreve com agentes.
 
 **Para aprofundar** (quando o caso pedir):
 
-- [Synthetic data](../temas/11-fine-tuning.md#synthetic-data) ✅
+- [Synthetic data](../temas/11-fine-tuning.md#synthetic-data) `visto`
 - [Logprobs](../temas/02-como-llms-funcionam.md#logprobs)
 - [Bias variance](../temas/01-ml-essencial.md#bias-variance)
 - [Confusion matrix](../temas/01-ml-essencial.md#confusion-matrix)

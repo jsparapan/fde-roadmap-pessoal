@@ -19,14 +19,14 @@
 
 **Essencial** (sem isso você trava neste passo):
 
-- [System prompt](../temas/04-prompt-e-contexto.md#system-prompt) ✅: A instrução fixa que define papel, regras e formato. É a primeira peça que você ajusta no hillclimbing.
-- [Prompt engineering](../temas/04-prompt-e-contexto.md#prompt-engineering) ✅: Escrever instruções que o modelo segue bem. Num agente, o SOP do cliente vira o núcleo do prompt.
-- [Context engineering](../temas/04-prompt-e-contexto.md#context-engineering) ✅: Decidir o que entra no contexto, quando e em que ordem. É o trabalho central de quem constrói agentes.
+- [System prompt](../temas/04-prompt-e-contexto.md#system-prompt) `visto`: A instrução fixa que define papel, regras e formato. É a primeira peça que você ajusta no hillclimbing.
+- [Prompt engineering](../temas/04-prompt-e-contexto.md#prompt-engineering) `visto`: Escrever instruções que o modelo segue bem. Num agente, o SOP do cliente vira o núcleo do prompt.
+- [Context engineering](../temas/04-prompt-e-contexto.md#context-engineering) `visto`: Decidir o que entra no contexto, quando e em que ordem. É o trabalho central de quem constrói agentes.
 - [In context learning](../temas/04-prompt-e-contexto.md#in-context-learning): Ensinar com exemplos dentro do prompt. Casos difíceis do golden dataset viram exemplos.
-- [Function calling](../temas/06-agentes-e-ferramentas.md#function-calling) ✅: O modelo pede para chamar uma função com argumentos estruturados. É a base de toda ferramenta.
-- [RAG](../temas/05-rag.md#rag) ✅: Buscar trechos relevantes e entregá-los ao modelo antes da resposta. Resolve "o modelo não conhece nossos dados".
-- [Hybrid search](../temas/05-rag.md#hybrid-search) ✅: Combinar palavra-chave e semântica. Costuma ser o melhor padrão inicial em dados corporativos.
-- [Chunking](../temas/05-rag.md#chunking) ✅: Como cortar documentos em pedaços. Chunking ruim é a causa mais comum de RAG ruim.
+- [Function calling](../temas/06-agentes-e-ferramentas.md#function-calling) `visto`: O modelo pede para chamar uma função com argumentos estruturados. É a base de toda ferramenta.
+- [RAG](../temas/05-rag.md#rag) `visto`: Buscar trechos relevantes e entregá-los ao modelo antes da resposta. Resolve "o modelo não conhece nossos dados".
+- [Hybrid search](../temas/05-rag.md#hybrid-search) `visto`: Combinar palavra-chave e semântica. Costuma ser o melhor padrão inicial em dados corporativos.
+- [Chunking](../temas/05-rag.md#chunking) `visto`: Como cortar documentos em pedaços. Chunking ruim é a causa mais comum de RAG ruim.
 - [Claude code](../temas/07-engenharia-agentica.md#claude-code): Agente de código. No fluxo da Anthropic, ajuda a revisar rodadas de eval e propor correções.
 - [Harness](../temas/07-engenharia-agentica.md#harness): Construir o "arnês" em volta do modelo: ferramentas, contexto, verificações. É onde mora a confiabilidade.
 - [Qualidade embutida no harness](../temas/15-ai-sdlc.md#sdlc-harness-qualidade): Colocar testes, verificações e travas no ambiente do agente de código (e impedir que ele afrouxe testes), em vez de depender só da revisão. Para o FDE: Seu harness de desenvolvimento define a velocidade e a confiabilidade com que você entrega no cliente.
@@ -35,12 +35,12 @@
 **Para aprofundar** (quando o caso pedir):
 
 - [Chain-of-thought](../temas/04-prompt-e-contexto.md#cot)
-- [LangGraph](../temas/07-engenharia-agentica.md#langgraph) ✅
-- [LangChain](../temas/07-engenharia-agentica.md#langchain) ✅
+- [LangGraph](../temas/07-engenharia-agentica.md#langgraph) `visto`
+- [LangChain](../temas/07-engenharia-agentica.md#langchain) `visto`
 - [Cursor](../temas/07-engenharia-agentica.md#cursor)
-- [Temperature](../temas/02-como-llms-funcionam.md#temperature) ✅
+- [Temperature](../temas/02-como-llms-funcionam.md#temperature) `visto`
 - [Streaming](../temas/02-como-llms-funcionam.md#streaming)
-- [Embeddings](../temas/02-como-llms-funcionam.md#embeddings) ✅
+- [Embeddings](../temas/02-como-llms-funcionam.md#embeddings) `visto`
 - [Sessões paralelas e controle de versão](../temas/15-ai-sdlc.md#sdlc-paralelismo)
 - [Contexto para agentes de código](../temas/15-ai-sdlc.md#sdlc-contexto)
 

@@ -27,16 +27,16 @@ Template: [`templates/runbook.md`](../templates/runbook.md)
 
 - [LLMOps](../temas/12-system-design-e-infra.md#llmops): Operar sistemas com LLM: versões de prompt, evals de regressão, custo. É o dia a dia do Passo 13.
 - [Drift](../temas/08-avaliacao-e-observabilidade.md#drift): Os dados mudam ou a regra muda. Explica por que o agente piora sozinho e por que monitorar sempre.
-- [Observability](../temas/08-avaliacao-e-observabilidade.md#observability) ✅: Traces, spans e métricas. Sem isso não dá para ler o que o agente fez nem fazer hillclimbing.
-- [LLM evaluation](../temas/08-avaliacao-e-observabilidade.md#llm-evaluation) ✅: Métricas, benchmarks e métodos. A base para montar o golden dataset e o harness.
+- [Observability](../temas/08-avaliacao-e-observabilidade.md#observability) `visto`: Traces, spans e métricas. Sem isso não dá para ler o que o agente fez nem fazer hillclimbing.
+- [LLM evaluation](../temas/08-avaliacao-e-observabilidade.md#llm-evaluation) `visto`: Métricas, benchmarks e métodos. A base para montar o golden dataset e o harness.
 - [Medir o impacto real da IA](../temas/15-ai-sdlc.md#sdlc-medicao): DORA, métricas de produtividade como insumo ligado a valor de negócio, lei de Goodhart e a constatação de que mais agentes não aceleram a entrega por si só. Para o FDE: Ligado à linha de base do Passo 02 e às métricas do Passo 13: o cliente vai perguntar "quanto melhorou?".
 
 **Para aprofundar** (quando o caso pedir):
 
 - [Continual learning](../temas/11-fine-tuning.md#continual-learning)
 - [Distillation](../temas/11-fine-tuning.md#distillation)
-- [Quantization](../temas/10-latencia-e-custo.md#quantization) ✅
-- [vLLM](../temas/10-latencia-e-custo.md#vllm) ✅
+- [Quantization](../temas/10-latencia-e-custo.md#quantization) `visto`
+- [vLLM](../temas/10-latencia-e-custo.md#vllm) `visto`
 - [Software factories](../temas/15-ai-sdlc.md#sdlc-fabrica)
 - [Custo e tokens de agentes de código](../temas/15-ai-sdlc.md#sdlc-custo)
 

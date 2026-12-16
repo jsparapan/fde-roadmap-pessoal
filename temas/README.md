@@ -2,7 +2,7 @@
 
 Todos os temas do [roadmap de FDE](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap), organizados pelos 15 steps originais (0–14), mais um **Step 15 · AI SDLC** que acrescentei a partir da série [Build without limits](../ai-sdlc/README.md). Cada tema tem o link do post/vídeo original, um resumo meu do que importa para o FDE, os pré-requisitos, o que ele desbloqueia, em quais passos do fluxo ele é usado e em quais projetos você pratica.
 
-Legenda: ✅ = já visto na trilha de Engenharia de IA que você estudou (Jornada de Dados). Nesses, o foco agora é **implementar**, não reler.
+Legenda: `visto` = tema que já apareceu na trilha de Engenharia de IA que você estudou (Jornada de Dados). **Não significa dominado**: dominado é o que você marca com `[x]` em [`progresso.md`](../progresso.md), quando consegue explicar e decidir sobre o tema. Nos temas `visto`, o foco agora é implementar, não reler.
 
 | Step | Tema | Itens | Já visto |
 |---|---|---|---|

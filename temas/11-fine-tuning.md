@@ -5,7 +5,7 @@
 [← Todos os temas](README.md) · [Fluxo de trabalho](../fluxo/README.md)
 
 <a id="fine-tuning"></a>
-### ✅ How does Fine-Tuning work?
+### How does Fine-Tuning work? `visto`
 
 [Ler](https://outcomeschool.com/blog/how-does-fine-tuning-work)
 
@@ -17,7 +17,7 @@ Continuar o treino com dados do cliente para ajustar comportamento ou formato.
 - **Pratique em:** [Especialização: destilar a triagem num modelo pequeno](../projetos/07-especializacao-destilacao/README.md)
 
 <a id="rag-vs-ft"></a>
-### ✅ RAG vs Fine-Tuning
+### RAG vs Fine-Tuning `visto`
 
 [Ler](https://outcomeschool.com/blog/rag-vs-fine-tuning)
 
@@ -36,7 +36,7 @@ Treinar o modelo para seguir instruções. Explica por que modelos de chat se co
 
 
 <a id="lora"></a>
-### ✅ What is LoRA (Low-Rank Adaptation)?
+### What is LoRA (Low-Rank Adaptation)? `visto`
 
 [Ler](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)
 
@@ -47,7 +47,7 @@ Treinar só pequenas matrizes extras. Fine-tuning barato.
 - **Pratique em:** [Especialização: destilar a triagem num modelo pequeno](../projetos/07-especializacao-destilacao/README.md)
 
 <a id="qlora"></a>
-### ✅ How does QLoRA fine-tune on one GPU?
+### How does QLoRA fine-tune on one GPU? `visto`
 
 [Ler](https://outcomeschool.com/blog/quantized-low-rank-adaptation-qlora)
 
@@ -76,7 +76,7 @@ Um modelo grande ensina um pequeno. Caminho para cortar custo em tarefas de alto
 - **Pratique em:** [Especialização: destilar a triagem num modelo pequeno](../projetos/07-especializacao-destilacao/README.md)
 
 <a id="synthetic-data"></a>
-### ✅ How does Synthetic Data train LLMs?
+### How does Synthetic Data train LLMs? `visto`
 
 [Ler](https://outcomeschool.com/blog/synthetic-data-for-llms)
 

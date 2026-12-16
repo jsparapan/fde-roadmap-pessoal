@@ -21,12 +21,12 @@
 
 **Essencial** (sem isso você trava neste passo):
 
-- [Observability](../temas/08-avaliacao-e-observabilidade.md#observability) ✅: Traces, spans e métricas. Sem isso não dá para ler o que o agente fez nem fazer hillclimbing.
-- [Agent loop](../temas/06-agentes-e-ferramentas.md#agent-loop) ✅: Pensar, agir, observar, repetir. Entender o loop é entender os traces que você vai ler no hillclimbing.
-- [System prompt](../temas/04-prompt-e-contexto.md#system-prompt) ✅: A instrução fixa que define papel, regras e formato. É a primeira peça que você ajusta no hillclimbing.
+- [Observability](../temas/08-avaliacao-e-observabilidade.md#observability) `visto`: Traces, spans e métricas. Sem isso não dá para ler o que o agente fez nem fazer hillclimbing.
+- [Agent loop](../temas/06-agentes-e-ferramentas.md#agent-loop) `visto`: Pensar, agir, observar, repetir. Entender o loop é entender os traces que você vai ler no hillclimbing.
+- [System prompt](../temas/04-prompt-e-contexto.md#system-prompt) `visto`: A instrução fixa que define papel, regras e formato. É a primeira peça que você ajusta no hillclimbing.
 - [Lost in the middle](../temas/02-como-llms-funcionam.md#lost-in-the-middle): Informação no meio de contextos longos é mais esquecida. Motivo para não "jogar tudo no prompt".
-- [Hallucination](../temas/02-como-llms-funcionam.md#hallucination) ✅: Por que o modelo inventa com confiança. Você vai explicar isso em toda primeira reunião.
-- [Reranker](../temas/05-rag.md#reranker) ✅: Um segundo modelo reordena os candidatos. Um dos ganhos mais baratos de qualidade.
+- [Hallucination](../temas/02-como-llms-funcionam.md#hallucination) `visto`: Por que o modelo inventa com confiança. Você vai explicar isso em toda primeira reunião.
+- [Reranker](../temas/05-rag.md#reranker) `visto`: Um segundo modelo reordena os candidatos. Um dos ganhos mais baratos de qualidade.
 - [Contextual retrieval](../temas/05-rag.md#contextual-retrieval): Acrescentar contexto do documento a cada chunk antes de indexar. Reduz buscas que trazem o trecho errado.
 - [Claude code](../temas/07-engenharia-agentica.md#claude-code): Agente de código. No fluxo da Anthropic, ajuda a revisar rodadas de eval e propor correções.
 - [Revisão de código na era agêntica](../temas/15-ai-sdlc.md#sdlc-revisao): Quando gerar código fica barato, revisar vira o gargalo. PRs menores, revisores agênticos que exigem evidência e revisão agendada do repositório. Para o FDE: Você vai entregar protótipos em dias com agentes de código; precisa revisar rápido sem deixar passar erro no código do cliente.
@@ -39,7 +39,7 @@
 - [HyDE](../temas/05-rag.md#hyde)
 - [Reflection](../temas/06-agentes-e-ferramentas.md#reflection)
 - [Loop engineering](../temas/07-engenharia-agentica.md#loop-engineering)
-- [Fine tuning](../temas/11-fine-tuning.md#fine-tuning) ✅
+- [Fine tuning](../temas/11-fine-tuning.md#fine-tuning) `visto`
 - [ColBERT](../temas/05-rag.md#colbert)
 - [Custo e tokens de agentes de código](../temas/15-ai-sdlc.md#sdlc-custo)
 

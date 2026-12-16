@@ -23,7 +23,7 @@ O objetivo escondido: concluir, pelo Portão 1, que isso **não** precisa de um 
 
 ## Temas que você vai aplicar
 
-[LLM vs agent](../../temas/06-agentes-e-ferramentas.md#llm-vs-agent) ✅, [Prompt engineering](../../temas/04-prompt-e-contexto.md#prompt-engineering) ✅, [System prompt](../../temas/04-prompt-e-contexto.md#system-prompt) ✅, [In context learning](../../temas/04-prompt-e-contexto.md#in-context-learning), [Constrained decoding](../../temas/06-agentes-e-ferramentas.md#constrained-decoding), [Confusion matrix](../../temas/01-ml-essencial.md#confusion-matrix), [Precision/recall](../../temas/01-ml-essencial.md#precision-recall), [LLM evaluation](../../temas/08-avaliacao-e-observabilidade.md#llm-evaluation) ✅, [Train/val/test split](../../temas/01-ml-essencial.md#split), [Temperature](../../temas/02-como-llms-funcionam.md#temperature) ✅
+[LLM vs agent](../../temas/06-agentes-e-ferramentas.md#llm-vs-agent) `visto`, [Prompt engineering](../../temas/04-prompt-e-contexto.md#prompt-engineering) `visto`, [System prompt](../../temas/04-prompt-e-contexto.md#system-prompt) `visto`, [In context learning](../../temas/04-prompt-e-contexto.md#in-context-learning), [Constrained decoding](../../temas/06-agentes-e-ferramentas.md#constrained-decoding), [Confusion matrix](../../temas/01-ml-essencial.md#confusion-matrix), [Precision/recall](../../temas/01-ml-essencial.md#precision-recall), [LLM evaluation](../../temas/08-avaliacao-e-observabilidade.md#llm-evaluation) `visto`, [Train/val/test split](../../temas/01-ml-essencial.md#split), [Temperature](../../temas/02-como-llms-funcionam.md#temperature) `visto`
 
 ## Dados
 

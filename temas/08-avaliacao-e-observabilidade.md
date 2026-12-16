@@ -5,7 +5,7 @@
 [← Todos os temas](README.md) · [Fluxo de trabalho](../fluxo/README.md)
 
 <a id="llm-evaluation"></a>
-### ✅ What is LLM Evaluation?
+### What is LLM Evaluation? `visto`
 
 [Ler](https://outcomeschool.com/blog/llm-evaluation)
 
@@ -17,7 +17,7 @@ Métricas, benchmarks e métodos. A base para montar o golden dataset e o harnes
 - **Pratique em:** [Triagem de mensagens de clientes](../projetos/01-triagem-de-mensagens/README.md)
 
 <a id="llm-as-judge"></a>
-### ✅ What is LLM as a Judge?
+### What is LLM as a Judge? `visto`
 
 [Ler](https://outcomeschool.com/blog/llm-as-a-judge)
 
@@ -28,7 +28,7 @@ Um modelo corrige outro usando uma rubrica. Para casos de julgamento onde não h
 - **Pratique em:** [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
 
 <a id="rag-evaluation"></a>
-### ✅ How do you evaluate a RAG system?
+### How do you evaluate a RAG system? `visto`
 
 [Ler](https://outcomeschool.com/blog/rag-evaluation)
 
@@ -51,7 +51,7 @@ Avaliar resultado final e trajetória (ferramentas certas, ordem certa).
 - **Pratique em:** [Analista de dados conversacional (text-to-SQL + MCP)](../projetos/02-analista-de-dados-conversacional/README.md), [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
 
 <a id="observability"></a>
-### ✅ What is AI Agent Observability?
+### What is AI Agent Observability? `visto`
 
 [Ler](https://outcomeschool.com/blog/ai-agent-observability)
 

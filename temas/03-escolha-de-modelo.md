@@ -43,7 +43,7 @@ Arquitetura que ativa só parte do modelo por token. Importa ao avaliar modelos 
 
 
 <a id="multimodal"></a>
-### ✅ What is Multimodal AI?
+### What is Multimodal AI? `visto`
 
 [Ler](https://outcomeschool.com/blog/multimodal-ai)
 
@@ -60,7 +60,7 @@ Como imagem e texto vão para o mesmo espaço vetorial. Base para busca por imag
 
 
 <a id="vlm"></a>
-### ✅ How does a Vision-Language Model (VLM) work?
+### How does a Vision-Language Model (VLM) work? `visto`
 
 [Ler](https://outcomeschool.com/blog/vision-language-model-vlm)
 
@@ -68,7 +68,7 @@ Modelos que entendem imagens e respondem em texto. Alternativa moderna a pipelin
 
 
 <a id="llm-routing"></a>
-### ✅ What is LLM Routing?
+### What is LLM Routing? `visto`
 
 [Ler](https://outcomeschool.com/blog/llm-routing)
 
