@@ -4,6 +4,8 @@
 
 [← Projetos](../README.md)
 
+**Antes de começar, termine:** [M9 · Produção e system design](../../estudo/M09-producao-e-system-design.md)
+
 ## O problema do cliente
 
 A Aurora quer rodar os agentes P1, P2 e P4 numa plataforma única, com custo previsível, trocas de modelo seguras e alguém de plantão que não seja o construtor.

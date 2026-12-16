@@ -11,6 +11,7 @@
 
 Visão de ponta a ponta de um agente de voz. Comece por aqui.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Desbloqueia:** [Cascata vs S2S](13-agente-de-voz.md#cascaded-vs-s2s), [Latency budget](13-agente-de-voz.md#latency-budget), [Voice function calling](13-agente-de-voz.md#voice-function-calling)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
 
@@ -21,6 +22,7 @@ Visão de ponta a ponta de um agente de voz. Comece por aqui.
 
 Fala→texto→LLM→fala vs modelo que fala direto. A primeira decisão de arquitetura.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pré-requisitos:** [Voice design](13-agente-de-voz.md#voice-design)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
 
@@ -31,6 +33,7 @@ Fala→texto→LLM→fala vs modelo que fala direto. A primeira decisão de arqu
 
 Um fala de cada vez vs os dois ao mesmo tempo.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="webrtc-websocket"></a>
 ### How do WebRTC and WebSocket differ for voice AI agents?
@@ -39,6 +42,7 @@ Um fala de cada vez vs os dois ao mesmo tempo.
 
 Transporte de áudio: qual usar e por quê.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="turn-taking"></a>
 ### What is turn-taking in a voice AI agent?
@@ -47,6 +51,7 @@ Transporte de áudio: qual usar e por quê.
 
 Saber quando é a vez de falar.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Desbloqueia:** [Barge in](13-agente-de-voz.md#barge-in), [Endpointing](13-agente-de-voz.md#endpointing)
 
 <a id="endpointing"></a>
@@ -56,6 +61,7 @@ Saber quando é a vez de falar.
 
 Detectar o fim da fala do usuário.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pré-requisitos:** [Turn taking](13-agente-de-voz.md#turn-taking)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
 
@@ -66,6 +72,7 @@ Detectar o fim da fala do usuário.
 
 Detectar fim de turno por silêncio vs por modelo.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="dynamic-endpointing"></a>
 ### How does dynamic endpointing adapt to how fast a user talks?
@@ -74,6 +81,7 @@ Detectar fim de turno por silêncio vs por modelo.
 
 Ajustar a espera ao ritmo de cada pessoa.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="cutting-off"></a>
 ### Why does a voice agent cut people off mid-sentence?
@@ -82,6 +90,7 @@ Ajustar a espera ao ritmo de cada pessoa.
 
 As causas de interromper o usuário e como evitar.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="long-pauses"></a>
 ### How does a voice agent handle long pauses when the user is thinking?
@@ -90,6 +99,7 @@ As causas de interromper o usuário e como evitar.
 
 Não atropelar quem está pensando.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="unfinished-input"></a>
 ### How does a voice agent know a phone number or email is not finished yet?
@@ -98,6 +108,7 @@ Não atropelar quem está pensando.
 
 Esperar entradas que vêm em partes.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="barge-in"></a>
 ### What is barge-in in a voice AI agent?
@@ -106,6 +117,7 @@ Esperar entradas que vêm em partes.
 
 O usuário interrompe o agente.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pré-requisitos:** [Turn taking](13-agente-de-voz.md#turn-taking)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
 
@@ -116,6 +128,7 @@ O usuário interrompe o agente.
 
 Separar interrupção de ruído.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="backchannels"></a>
 ### What are backchannels, and why should "mm-hmm" not stop the agent?
@@ -124,6 +137,7 @@ Separar interrupção de ruído.
 
 Sinais de escuta que não são interrupção.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="stop-speaking"></a>
 ### How does a voice agent stop speaking instantly when interrupted?
@@ -132,6 +146,7 @@ Sinais de escuta que não são interrupção.
 
 Parar o áudio na hora certa.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="truncate-context"></a>
 ### How does a voice agent truncate its memory to only what the user actually heard?
@@ -140,6 +155,7 @@ Parar o áudio na hora certa.
 
 O histórico deve ter só o que o usuário ouviu.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="false-interruption"></a>
 ### How does a voice agent recover from a false interruption?
@@ -148,6 +164,7 @@ O histórico deve ter só o que o usuário ouviu.
 
 Retomar quando a interrupção não era real.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="latency-budget"></a>
 ### How do you build a latency budget for a voice AI agent?
@@ -156,6 +173,7 @@ Retomar quando a interrupção não era real.
 
 Dividir o tempo máximo entre cada etapa. Técnica que vale para qualquer agente.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pré-requisitos:** [Voice design](13-agente-de-voz.md#voice-design), [Prefill decode](10-latencia-e-custo.md#prefill-decode)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
 
@@ -166,6 +184,7 @@ Dividir o tempo máximo entre cada etapa. Técnica que vale para qualquer agente
 
 Como medir a latência percebida.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="ttfa"></a>
 ### Why does the time-to-first-audio matter more than total response time?
@@ -174,6 +193,7 @@ Como medir a latência percebida.
 
 O primeiro som importa mais que o tempo total.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
 
 <a id="sentence-chunking"></a>
@@ -183,6 +203,7 @@ O primeiro som importa mais que o tempo total.
 
 Mandar frase a frase para a síntese de voz.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="streaming-tts"></a>
 ### How does a TTS model start speaking before the full sentence arrives?
@@ -191,6 +212,7 @@ Mandar frase a frase para a síntese de voz.
 
 Síntese de voz em streaming.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pré-requisitos:** [Streaming](02-como-llms-funcionam.md#streaming)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
 
@@ -201,6 +223,7 @@ Síntese de voz em streaming.
 
 Começar a pensar a resposta antes do fim da fala.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="filler-phrases"></a>
 ### How do filler phrases hide latency in a voice agent?
@@ -209,6 +232,7 @@ Começar a pensar a resposta antes do fim da fala.
 
 "Só um instante..." para esconder espera.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="slow-tools"></a>
 ### How does a voice agent hide the delay of a slow tool call?
@@ -217,6 +241,7 @@ Começar a pensar a resposta antes do fim da fala.
 
 Lidar com ferramentas lentas sem silêncio constrangedor.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="voice-prompt"></a>
 ### How do you write a system prompt for a voice agent, not a chat bot?
@@ -225,6 +250,7 @@ Lidar com ferramentas lentas sem silêncio constrangedor.
 
 Prompt para fala: frases curtas, sem markdown.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
 
 <a id="voice-function-calling"></a>
@@ -234,6 +260,7 @@ Prompt para fala: frases curtas, sem markdown.
 
 Ferramentas no meio de uma conversa falada.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pré-requisitos:** [Function calling](06-agentes-e-ferramentas.md#function-calling), [Voice design](13-agente-de-voz.md#voice-design)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
 
@@ -244,6 +271,7 @@ Ferramentas no meio de uma conversa falada.
 
 Datas, números e endereços falados.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
 
 <a id="confirm-correct"></a>
@@ -253,6 +281,7 @@ Datas, números e endereços falados.
 
 Confirmar o que foi entendido.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="conversation-state"></a>
 ### How does a voice agent manage conversation state across a long call?
@@ -261,6 +290,7 @@ Confirmar o que foi entendido.
 
 Estado ao longo de uma ligação longa.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="voice-handoffs"></a>
 ### How do multi-agent handoffs work in a voice AI system?
@@ -269,6 +299,7 @@ Estado ao longo de uma ligação longa.
 
 Passar a ligação entre agentes especialistas.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="call-ending"></a>
 ### How does a voice agent decide when to end the call?
@@ -277,6 +308,7 @@ Passar a ligação entre agentes especialistas.
 
 Encerrar a ligação na hora certa.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="pronunciation"></a>
 ### How do pronunciation dictionaries fix how TTS says names and brands?
@@ -285,6 +317,7 @@ Encerrar a ligação na hora certa.
 
 Pronunciar nomes e marcas corretamente.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="keyword-boosting"></a>
 ### How does keyword boosting help ASR recognize domain words?
@@ -293,6 +326,7 @@ Pronunciar nomes e marcas corretamente.
 
 Ajudar o reconhecimento de fala com termos do domínio.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="accents-noise"></a>
 ### How does a voice agent handle accents and noisy environments?
@@ -301,6 +335,7 @@ Ajudar o reconhecimento de fala com termos do domínio.
 
 Sotaques e ambientes barulhentos.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="language-switching"></a>
 ### How does a voice agent detect and switch the user's language mid-call?
@@ -309,6 +344,7 @@ Sotaques e ambientes barulhentos.
 
 Trocar de idioma no meio da ligação.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="phone-calls"></a>
 ### How does a voice AI agent answer a phone call?
@@ -317,6 +353,7 @@ Trocar de idioma no meio da ligação.
 
 Ligar o agente à telefonia.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="sip-rtp"></a>
 ### How do SIP and RTP carry a phone call to a voice agent?
@@ -325,6 +362,7 @@ Ligar o agente à telefonia.
 
 Os protocolos da telefonia.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="dtmf"></a>
 ### How does DTMF keypad input work in a voice agent?
@@ -333,6 +371,7 @@ Os protocolos da telefonia.
 
 Teclas do telefone como entrada.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="amd"></a>
 ### How does voicemail and answering machine detection work?
@@ -341,6 +380,7 @@ Teclas do telefone como entrada.
 
 Detectar caixa postal.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="outbound"></a>
 ### How does an outbound calling voice agent work?
@@ -349,6 +389,7 @@ Detectar caixa postal.
 
 Agente que faz ligações.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="call-transfer"></a>
 ### How does a voice agent transfer a call to a human with context?
@@ -357,6 +398,7 @@ Agente que faz ligações.
 
 Transferir para humano levando o contexto. O "escalonamento" da voz.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pré-requisitos:** [Human-in-the-loop](06-agentes-e-ferramentas.md#hitl)
 - **Usado no fluxo:** [12 · Planejar o rollout](../fluxo/12-rollout.md) (aprofundar)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
@@ -368,6 +410,7 @@ Transferir para humano levando o contexto. O "escalonamento" da voz.
 
 Evals para voz.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pré-requisitos:** [Agent evaluation](08-avaliacao-e-observabilidade.md#agent-evaluation)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
 
@@ -378,6 +421,7 @@ Evals para voz.
 
 Testar com ligações simuladas em escala.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)
 
 <a id="voice-metrics"></a>
@@ -387,6 +431,7 @@ Testar com ligações simuladas em escala.
 
 Métricas de produção para voz.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="voice-debugging"></a>
 ### How do you debug a bad voice agent call with traces and recordings?
@@ -395,6 +440,7 @@ Métricas de produção para voz.
 
 Depurar uma ligação ruim com traces e gravações.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="voice-guardrails"></a>
 ### How do guardrails keep a voice agent safe on live calls?
@@ -403,6 +449,7 @@ Depurar uma ligação ruim com traces e gravações.
 
 Guardrails em ligações ao vivo.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="voice-scaling"></a>
 ### How do you scale a voice AI agent to thousands of concurrent calls?
@@ -411,6 +458,7 @@ Guardrails em ligações ao vivo.
 
 Escalar para milhares de ligações.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 
 <a id="voice-cost"></a>
 ### What drives the cost per minute of a voice AI agent?
@@ -419,4 +467,5 @@ Escalar para milhares de ligações.
 
 O que compõe o custo por minuto.
 
+- **Onde estudar:** [Especialização: Agentes de voz](../caminhos/especializacoes.md#voz)
 - **Pratique em:** [Especialização: agente de voz "Onde está meu pedido?"](../projetos/06-especializacao-agente-de-voz/README.md)

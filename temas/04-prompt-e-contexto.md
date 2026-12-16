@@ -11,6 +11,7 @@
 
 Escrever instruções que o modelo segue bem. Num agente, o SOP do cliente vira o núcleo do prompt.
 
+- **Onde estudar:** [M2 · Prompt e contexto](../estudo/M02-prompt-e-contexto.md) (essencial)
 - **Desbloqueia:** [Context engineering](04-prompt-e-contexto.md#context-engineering), [RAG](05-rag.md#rag), [Text-to-SQL](05-rag.md#text-to-sql), [System prompt](04-prompt-e-contexto.md#system-prompt), [In context learning](04-prompt-e-contexto.md#in-context-learning), [Chain-of-thought](04-prompt-e-contexto.md#cot), [Prompt chaining](04-prompt-e-contexto.md#prompt-chaining), [Function calling](06-agentes-e-ferramentas.md#function-calling)
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (essencial)
 - **Pratique em:** [Triagem de mensagens de clientes](../projetos/01-triagem-de-mensagens/README.md)
@@ -22,6 +23,7 @@ Escrever instruções que o modelo segue bem. Num agente, o SOP do cliente vira 
 
 A instrução fixa que define papel, regras e formato. É a primeira peça que você ajusta no hillclimbing.
 
+- **Onde estudar:** [M2 · Prompt e contexto](../estudo/M02-prompt-e-contexto.md) (essencial)
 - **Pré-requisitos:** [Prompt engineering](04-prompt-e-contexto.md#prompt-engineering)
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (essencial), [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (essencial)
 - **Pratique em:** [Triagem de mensagens de clientes](../projetos/01-triagem-de-mensagens/README.md)
@@ -33,6 +35,7 @@ A instrução fixa que define papel, regras e formato. É a primeira peça que v
 
 Ensinar com exemplos dentro do prompt. Casos difíceis do golden dataset viram exemplos.
 
+- **Onde estudar:** [M2 · Prompt e contexto](../estudo/M02-prompt-e-contexto.md) (essencial)
 - **Pré-requisitos:** [Prompt engineering](04-prompt-e-contexto.md#prompt-engineering)
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (essencial)
 - **Pratique em:** [Triagem de mensagens de clientes](../projetos/01-triagem-de-mensagens/README.md)
@@ -44,6 +47,7 @@ Ensinar com exemplos dentro do prompt. Casos difíceis do golden dataset viram e
 
 Pedir o raciocínio passo a passo. Melhora julgamento e deixa o trace auditável.
 
+- **Onde estudar:** [M2 · Prompt e contexto](../estudo/M02-prompt-e-contexto.md) (essencial)
 - **Pré-requisitos:** [Prompt engineering](04-prompt-e-contexto.md#prompt-engineering)
 - **Desbloqueia:** [Self consistency](04-prompt-e-contexto.md#self-consistency), [Tree of thoughts](04-prompt-e-contexto.md#tree-of-thoughts)
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (aprofundar)
@@ -55,6 +59,7 @@ Pedir o raciocínio passo a passo. Melhora julgamento e deixa o trace auditável
 
 Gerar várias respostas e ficar com a mais frequente. Troca custo por confiabilidade.
 
+- **Onde estudar:** [M2 · Prompt e contexto](../estudo/M02-prompt-e-contexto.md) (complementar)
 - **Pré-requisitos:** [Chain-of-thought](04-prompt-e-contexto.md#cot)
 - **Usado no fluxo:** [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (aprofundar)
 
@@ -65,6 +70,7 @@ Gerar várias respostas e ficar com a mais frequente. Troca custo por confiabili
 
 Quebrar a tarefa em chamadas encadeadas. Muitas vezes resolve sem precisar de um agente.
 
+- **Onde estudar:** [M2 · Prompt e contexto](../estudo/M02-prompt-e-contexto.md) (essencial)
 - **Pré-requisitos:** [Prompt engineering](04-prompt-e-contexto.md#prompt-engineering)
 - **Usado no fluxo:** [01 · Priorizar o caso de uso](../fluxo/01-priorizar.md) (essencial), [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (essencial)
 
@@ -75,6 +81,7 @@ Quebrar a tarefa em chamadas encadeadas. Muitas vezes resolve sem precisar de um
 
 Explorar vários caminhos de raciocínio. Técnica de nicho; saiba que existe.
 
+- **Onde estudar:** [M2 · Prompt e contexto](../estudo/M02-prompt-e-contexto.md) (complementar)
 - **Pré-requisitos:** [Chain-of-thought](04-prompt-e-contexto.md#cot)
 
 <a id="context-engineering"></a>
@@ -84,6 +91,7 @@ Explorar vários caminhos de raciocínio. Técnica de nicho; saiba que existe.
 
 Decidir o que entra no contexto, quando e em que ordem. É o trabalho central de quem constrói agentes.
 
+- **Onde estudar:** [M2 · Prompt e contexto](../estudo/M02-prompt-e-contexto.md) (essencial)
 - **Pré-requisitos:** [Context window](02-como-llms-funcionam.md#context-window), [Prompt engineering](04-prompt-e-contexto.md#prompt-engineering)
 - **Desbloqueia:** [Context compaction](04-prompt-e-contexto.md#context-compaction), [Contexto para agentes de código](15-ai-sdlc.md#sdlc-contexto)
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (essencial)
@@ -96,6 +104,7 @@ Decidir o que entra no contexto, quando e em que ordem. É o trabalho central de
 
 Resumir o histórico para caber no contexto. Necessário em agentes de tarefas longas.
 
+- **Onde estudar:** [M2 · Prompt e contexto](../estudo/M02-prompt-e-contexto.md) (complementar)
 - **Pré-requisitos:** [Context engineering](04-prompt-e-contexto.md#context-engineering)
 - **Usado no fluxo:** [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (aprofundar)
 
@@ -106,6 +115,7 @@ Resumir o histórico para caber no contexto. Necessário em agentes de tarefas l
 
 Reaproveitar a parte fixa do prompt entre chamadas. Corta custo e latência com quase nenhum esforço.
 
+- **Onde estudar:** [M2 · Prompt e contexto](../estudo/M02-prompt-e-contexto.md) (essencial)
 - **Pré-requisitos:** [KV cache](10-latencia-e-custo.md#kv-cache)
 - **Desbloqueia:** [Custo e tokens de agentes de código](15-ai-sdlc.md#sdlc-custo)
 - **Usado no fluxo:** [09 · Montar o ambiente de produção](../fluxo/09-ambiente-de-producao.md) (essencial)

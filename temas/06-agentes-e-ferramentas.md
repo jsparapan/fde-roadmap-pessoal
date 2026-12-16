@@ -11,6 +11,7 @@
 
 Um LLM que decide, num loop, quais ferramentas usar até concluir uma tarefa.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (essencial)
 - **Pré-requisitos:** [Function calling](06-agentes-e-ferramentas.md#function-calling)
 - **Desbloqueia:** [Agent loop](06-agentes-e-ferramentas.md#agent-loop)
 - **Pratique em:** [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
@@ -22,6 +23,7 @@ Um LLM que decide, num loop, quais ferramentas usar até concluir uma tarefa.
 
 Gerar conteúdo vs executar tarefas. Ajuda a calibrar a expectativa do cliente.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Usado no fluxo:** [01 · Priorizar o caso de uso](../fluxo/01-priorizar.md) (aprofundar)
 
 <a id="llm-vs-agent"></a>
@@ -31,6 +33,7 @@ Gerar conteúdo vs executar tarefas. Ajuda a calibrar a expectativa do cliente.
 
 Quando uma chamada basta e quando precisa de agente. É o Portão 1 do fluxo.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (essencial)
 - **Usado no fluxo:** [01 · Priorizar o caso de uso](../fluxo/01-priorizar.md) (essencial)
 - **Pratique em:** [Triagem de mensagens de clientes](../projetos/01-triagem-de-mensagens/README.md)
 
@@ -41,6 +44,7 @@ Quando uma chamada basta e quando precisa de agente. É o Portão 1 do fluxo.
 
 Conversar vs agir. Muitos pedidos de "chatbot" são na verdade agentes, e vice-versa.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Usado no fluxo:** [01 · Priorizar o caso de uso](../fluxo/01-priorizar.md) (essencial)
 
 <a id="function-calling"></a>
@@ -50,6 +54,7 @@ Conversar vs agir. Muitos pedidos de "chatbot" são na verdade agentes, e vice-v
 
 O modelo pede para chamar uma função com argumentos estruturados. É a base de toda ferramenta.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (essencial)
 - **Pré-requisitos:** [Prompt engineering](04-prompt-e-contexto.md#prompt-engineering)
 - **Desbloqueia:** [Constrained decoding](06-agentes-e-ferramentas.md#constrained-decoding), [AI agent](06-agentes-e-ferramentas.md#ai-agent), [MCP](06-agentes-e-ferramentas.md#mcp), [Prompt injection](09-seguranca-e-confianca.md#prompt-injection), [Voice function calling](13-agente-de-voz.md#voice-function-calling)
 - **Usado no fluxo:** [04 · Desenhar a plataforma do agente](../fluxo/04-plataforma.md) (essencial), [06 · Construir o protótipo](../fluxo/06-prototipo.md) (essencial)
@@ -62,6 +67,7 @@ O modelo pede para chamar uma função com argumentos estruturados. É a base de
 
 Forçar a saída a seguir um schema. Garante saída estruturada e verificável.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (essencial)
 - **Pré-requisitos:** [Function calling](06-agentes-e-ferramentas.md#function-calling)
 - **Desbloqueia:** [Text-to-SQL](05-rag.md#text-to-sql)
 - **Usado no fluxo:** [04 · Desenhar a plataforma do agente](../fluxo/04-plataforma.md) (essencial)
@@ -74,6 +80,7 @@ Forçar a saída a seguir um schema. Garante saída estruturada e verificável.
 
 Pensar, agir, observar, repetir. Entender o loop é entender os traces que você vai ler no hillclimbing.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (essencial)
 - **Pré-requisitos:** [AI agent](06-agentes-e-ferramentas.md#ai-agent)
 - **Desbloqueia:** [Agentic RAG](05-rag.md#agentic-rag), [ReAct](06-agentes-e-ferramentas.md#react), [Plan execute](06-agentes-e-ferramentas.md#plan-execute), [Reflection](06-agentes-e-ferramentas.md#reflection), [Human-in-the-loop](06-agentes-e-ferramentas.md#hitl), [Agent memory](06-agentes-e-ferramentas.md#agent-memory), [Computer use](06-agentes-e-ferramentas.md#computer-use), [Harness](07-engenharia-agentica.md#harness), [Loop engineering](07-engenharia-agentica.md#loop-engineering), [Graph engineering](07-engenharia-agentica.md#graph-engineering), [Agent evaluation](08-avaliacao-e-observabilidade.md#agent-evaluation), [Observability](08-avaliacao-e-observabilidade.md#observability)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (essencial), [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (essencial)
@@ -86,6 +93,7 @@ Pensar, agir, observar, repetir. Entender o loop é entender os traces que você
 
 Raciocínio intercalado com ações. O padrão mais comum.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (essencial)
 - **Pré-requisitos:** [Agent loop](06-agentes-e-ferramentas.md#agent-loop)
 - **Desbloqueia:** [Multi agent](06-agentes-e-ferramentas.md#multi-agent)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (essencial)
@@ -98,6 +106,7 @@ Raciocínio intercalado com ações. O padrão mais comum.
 
 Planejar tudo antes e executar depois. Mais previsível em processos longos.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Pré-requisitos:** [Agent loop](06-agentes-e-ferramentas.md#agent-loop)
 - **Desbloqueia:** [Spec-driven development e planos](15-ai-sdlc.md#sdlc-sdd)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (essencial)
@@ -109,6 +118,7 @@ Planejar tudo antes e executar depois. Mais previsível em processos longos.
 
 O agente revisa o próprio trabalho. Uma forma automática de maker-checker.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Pré-requisitos:** [Agent loop](06-agentes-e-ferramentas.md#agent-loop)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (aprofundar), [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (aprofundar)
 - **Pratique em:** [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
@@ -120,6 +130,7 @@ O agente revisa o próprio trabalho. Uma forma automática de maker-checker.
 
 Pausar para aprovação humana em ações de risco ou irreversíveis. Obrigatório em setor regulado.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (essencial)
 - **Pré-requisitos:** [Agent loop](06-agentes-e-ferramentas.md#agent-loop)
 - **Desbloqueia:** [Call transfer](13-agente-de-voz.md#call-transfer)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (essencial), [05 · Desenhar os critérios de aceite](../fluxo/05-criterios-de-aceite.md) (essencial), [12 · Planejar o rollout](../fluxo/12-rollout.md) (essencial)
@@ -132,6 +143,7 @@ Pausar para aprovação humana em ações de risco ou irreversíveis. Obrigatór
 
 Memória de curto e longo prazo do agente. Importa em agentes que acompanham casos por dias.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Pré-requisitos:** [Agent loop](06-agentes-e-ferramentas.md#agent-loop)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (aprofundar)
 
@@ -142,6 +154,7 @@ Memória de curto e longo prazo do agente. Importa em agentes que acompanham cas
 
 Um exemplo concreto de memória em produto. Leitura leve.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 
 <a id="mcp"></a>
 ### What is MCP (Model Context Protocol)? `visto`
@@ -150,6 +163,7 @@ Um exemplo concreto de memória em produto. Leitura leve.
 
 Protocolo padrão para ligar agentes a sistemas. No fluxo da Anthropic, um servidor MCP por sistema do cliente.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (essencial)
 - **Pré-requisitos:** [Function calling](06-agentes-e-ferramentas.md#function-calling)
 - **Desbloqueia:** [MCP vs API](06-agentes-e-ferramentas.md#mcp-vs-api), [Agent skills](06-agentes-e-ferramentas.md#agent-skills), [Agent security](09-seguranca-e-confianca.md#agent-security), [Entender bases de código e legado](15-ai-sdlc.md#sdlc-conhecimento-codigo)
 - **Usado no fluxo:** [04 · Desenhar a plataforma do agente](../fluxo/04-plataforma.md) (essencial)
@@ -162,6 +176,7 @@ Protocolo padrão para ligar agentes a sistemas. No fluxo da Anthropic, um servi
 
 Por que não expor a API crua: ferramentas devem ser desenhadas por tarefa, não por endpoint.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (essencial)
 - **Pré-requisitos:** [MCP](06-agentes-e-ferramentas.md#mcp)
 - **Usado no fluxo:** [04 · Desenhar a plataforma do agente](../fluxo/04-plataforma.md) (essencial)
 - **Pratique em:** [Analista de dados conversacional (text-to-SQL + MCP)](../projetos/02-analista-de-dados-conversacional/README.md), [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
@@ -173,6 +188,7 @@ Por que não expor a API crua: ferramentas devem ser desenhadas por tarefa, não
 
 Pacotes de instruções e scripts que o agente carrega quando precisa. Uma das peças que você ajusta no hillclimbing.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (essencial)
 - **Pré-requisitos:** [MCP](06-agentes-e-ferramentas.md#mcp)
 - **Desbloqueia:** [Skills, mods e plugins](15-ai-sdlc.md#sdlc-skills-mods)
 - **Usado no fluxo:** [04 · Desenhar a plataforma do agente](../fluxo/04-plataforma.md) (essencial)
@@ -185,6 +201,7 @@ Pacotes de instruções e scripts que o agente carrega quando precisa. Uma das p
 
 Formato aberto para conhecimento consumido por agentes. Leitura de atualização.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 
 <a id="multi-agent"></a>
 ### What are Multi-Agent Systems? `visto`
@@ -193,6 +210,7 @@ Formato aberto para conhecimento consumido por agentes. Leitura de atualização
 
 Vários agentes colaborando. Só use quando um agente com boas ferramentas não basta.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Pré-requisitos:** [ReAct](06-agentes-e-ferramentas.md#react)
 - **Desbloqueia:** [Subagents](06-agentes-e-ferramentas.md#subagents), [Agent communication](06-agentes-e-ferramentas.md#agent-communication), [Orchestration](06-agentes-e-ferramentas.md#orchestration)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (aprofundar)
@@ -204,6 +222,7 @@ Vários agentes colaborando. Só use quando um agente com boas ferramentas não 
 
 Um agente principal delega partes a subagentes com contexto limpo. Decisão de arquitetura do Passo 03.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Pré-requisitos:** [Multi agent](06-agentes-e-ferramentas.md#multi-agent)
 - **Desbloqueia:** [Deep research](06-agentes-e-ferramentas.md#deep-research)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (essencial)
@@ -216,6 +235,7 @@ Um agente principal delega partes a subagentes com contexto limpo. Decisão de a
 
 Como agentes trocam mensagens e estado.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Pré-requisitos:** [Multi agent](06-agentes-e-ferramentas.md#multi-agent)
 - **Desbloqueia:** [A2A](06-agentes-e-ferramentas.md#a2a)
 
@@ -226,6 +246,7 @@ Como agentes trocam mensagens e estado.
 
 Protocolo para agentes de sistemas diferentes conversarem. Relevante em empresas com vários fornecedores.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Pré-requisitos:** [Agent communication](06-agentes-e-ferramentas.md#agent-communication)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (aprofundar)
 
@@ -236,6 +257,7 @@ Protocolo para agentes de sistemas diferentes conversarem. Relevante em empresas
 
 Coordenar modelos, ferramentas e passos num fluxo confiável.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Pré-requisitos:** [Multi agent](06-agentes-e-ferramentas.md#multi-agent)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (aprofundar)
 
@@ -246,6 +268,7 @@ Coordenar modelos, ferramentas e passos num fluxo confiável.
 
 Agentes que operam telas como uma pessoa. Saída para sistemas legados sem API.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Pré-requisitos:** [Agent loop](06-agentes-e-ferramentas.md#agent-loop)
 - **Desbloqueia:** [Browser agents](06-agentes-e-ferramentas.md#browser-agents)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (aprofundar)
@@ -257,6 +280,7 @@ Agentes que operam telas como uma pessoa. Saída para sistemas legados sem API.
 
 Agentes que navegam na web. Mesmo papel do anterior para sistemas web.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Pré-requisitos:** [Computer use](06-agentes-e-ferramentas.md#computer-use)
 
 <a id="deep-research"></a>
@@ -266,5 +290,6 @@ Agentes que navegam na web. Mesmo papel do anterior para sistemas web.
 
 Agente que busca, lê e sintetiza muitas fontes. Bom exemplo de orquestração com subagentes.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (complementar)
 - **Pré-requisitos:** [Subagents](06-agentes-e-ferramentas.md#subagents)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (aprofundar)

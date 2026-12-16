@@ -1,8 +1,10 @@
 # P0 · Sua bancada de engenharia agêntica
 
-**Nível:** Começo · **Duração estimada:** 1 semanas
+**Nível:** Começo · **Duração estimada:** 1 semana
 
 [← Projetos](../README.md)
+
+**Antes de começar, termine:** [M4 · Construir com agentes de código (AI SDLC)](../../estudo/M04-construir-com-agentes-de-codigo.md)
 
 ## O problema do cliente
 

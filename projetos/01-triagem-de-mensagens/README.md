@@ -4,6 +4,8 @@
 
 [← Projetos](../README.md)
 
+**Antes de começar, termine:** [M3 · Avaliação (evals)](../../estudo/M03-avaliacao.md), [M4 · Construir com agentes de código (AI SDLC)](../../estudo/M04-construir-com-agentes-de-codigo.md)
+
 ## O problema do cliente
 
 O time de atendimento da Aurora lê manualmente milhares de comentários e mensagens por mês para descobrir o que é reclamação de entrega, produto com defeito, pedido de reembolso ou elogio, e para extrair número do pedido e urgência.

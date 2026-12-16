@@ -354,15 +354,6 @@ flowchart LR
   claude_code --> sdlc_paralelismo
 ```
 
-## Ordem macro sugerida para você
+## Em que ordem estudar
 
-Você já estudou boa parte da teoria. A ordem abaixo prioriza o que falta para **conduzir** um projeto, intercalando com os projetos:
-
-0. Step 15 (AI SDLC): qualidade no harness, verificação e revisão → montar a **P0** (bancada), que você usa em todos os outros projetos.
-1. Revisão rápida dos steps 0, 2 e 4 (os marcados `visto`) → começar o **P1**.
-2. Step 8 (avaliação) a fundo, junto com o P1: é a maior lacuna de quem só estudou.
-3. Step 6 (agentes, MCP) + text-to-SQL → **P2**.
-4. Step 5 (RAG avançado) → **P3**.
-5. Step 9 (segurança) + releitura dos 13 passos → **P4**.
-6. Steps 10 e 12 → **P5**.
-7. Especialização (veja [especializacoes.md](especializacoes.md)).
+A ordem de estudo está em [`estudo/`](../estudo/README.md): módulos em sequência, cada um com temas, exercício e autoavaliação. Use este arquivo como referência quando travar num tema.

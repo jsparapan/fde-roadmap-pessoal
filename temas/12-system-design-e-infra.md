@@ -11,6 +11,7 @@
 
 Guia passo a passo de desenho de sistemas de IA, do mesmo autor. Base para a entrevista de system design.
 
+- **Onde estudar:** [M9 · Produção e system design](../estudo/M09-producao-e-system-design.md) (essencial)
 
 <a id="model-serving"></a>
 ### How does Model Serving work? `visto`
@@ -19,6 +20,7 @@ Guia passo a passo de desenho de sistemas de IA, do mesmo autor. Base para a ent
 
 Colocar um modelo atrás de uma API confiável e escalável.
 
+- **Onde estudar:** [M9 · Produção e system design](../estudo/M09-producao-e-system-design.md) (essencial)
 - **Usado no fluxo:** [04 · Desenhar a plataforma do agente](../fluxo/04-plataforma.md) (aprofundar), [09 · Montar o ambiente de produção](../fluxo/09-ambiente-de-producao.md) (essencial)
 - **Pratique em:** [Produção e operação da plataforma Aurora](../projetos/05-producao-e-operacao/README.md)
 
@@ -29,6 +31,7 @@ Colocar um modelo atrás de uma API confiável e escalável.
 
 Uma porta única para modelos: roteamento, limites, custos e logs. Peça típica da plataforma compartilhada.
 
+- **Onde estudar:** [M9 · Produção e system design](../estudo/M09-producao-e-system-design.md) (essencial)
 - **Usado no fluxo:** [04 · Desenhar a plataforma do agente](../fluxo/04-plataforma.md) (aprofundar), [09 · Montar o ambiente de produção](../fluxo/09-ambiente-de-producao.md) (essencial)
 - **Pratique em:** [Produção e operação da plataforma Aurora](../projetos/05-producao-e-operacao/README.md)
 
@@ -39,6 +42,7 @@ Uma porta única para modelos: roteamento, limites, custos e logs. Peça típica
 
 Por que GPU é o hardware de IA.
 
+- **Onde estudar:** [Especialização: Plataforma e inferência](../caminhos/especializacoes.md#infra)
 
 <a id="cuda"></a>
 ### How do CUDA Kernels work?
@@ -47,6 +51,7 @@ Por que GPU é o hardware de IA.
 
 O código que roda na GPU. Nível de infra profunda.
 
+- **Onde estudar:** [Especialização: Plataforma e inferência](../caminhos/especializacoes.md#infra)
 
 <a id="tpu"></a>
 ### How does a Google TPU work?
@@ -55,6 +60,7 @@ O código que roda na GPU. Nível de infra profunda.
 
 O acelerador do Google. Relevante em clientes GCP.
 
+- **Onde estudar:** [Especialização: Plataforma e inferência](../caminhos/especializacoes.md#infra)
 
 <a id="lpu"></a>
 ### How does an LPU work?
@@ -63,6 +69,7 @@ O acelerador do Google. Relevante em clientes GCP.
 
 Hardware focado em inferência rápida.
 
+- **Onde estudar:** [Especialização: Plataforma e inferência](../caminhos/especializacoes.md#infra)
 
 <a id="npu"></a>
 ### How does an NPU work?
@@ -71,6 +78,7 @@ Hardware focado em inferência rápida.
 
 Aceleradores em dispositivos. Para casos on-device.
 
+- **Onde estudar:** [Especialização: Plataforma e inferência](../caminhos/especializacoes.md#infra)
 
 <a id="cloud-vs-device"></a>
 ### Cloud vs On-device Model Deployment
@@ -79,6 +87,7 @@ Aceleradores em dispositivos. Para casos on-device.
 
 Onde o modelo roda e por quê. Entra na decisão de hospedagem do Passo 04.
 
+- **Onde estudar:** [M9 · Produção e system design](../estudo/M09-producao-e-system-design.md) (essencial)
 - **Usado no fluxo:** [04 · Desenhar a plataforma do agente](../fluxo/04-plataforma.md) (essencial)
 
 <a id="shadow-deployment"></a>
@@ -88,6 +97,7 @@ Onde o modelo roda e por quê. Entra na decisão de hospedagem do Passo 04.
 
 Rodar o novo sistema em paralelo sem agir. É exatamente o Passo 10 do fluxo.
 
+- **Onde estudar:** [M9 · Produção e system design](../estudo/M09-producao-e-system-design.md) (essencial)
 - **Pré-requisitos:** [Agent evaluation](08-avaliacao-e-observabilidade.md#agent-evaluation), [Observability](08-avaliacao-e-observabilidade.md#observability)
 - **Usado no fluxo:** [10 · Rodar em modo sombra](../fluxo/10-modo-sombra.md) (essencial)
 - **Pratique em:** [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
@@ -99,6 +109,7 @@ Rodar o novo sistema em paralelo sem agir. É exatamente o Passo 10 do fluxo.
 
 Operar sistemas com LLM: versões de prompt, evals de regressão, custo. É o dia a dia do Passo 13.
 
+- **Onde estudar:** [M9 · Produção e system design](../estudo/M09-producao-e-system-design.md) (essencial)
 - **Pré-requisitos:** [LLM evaluation](08-avaliacao-e-observabilidade.md#llm-evaluation), [Observability](08-avaliacao-e-observabilidade.md#observability)
 - **Usado no fluxo:** [04 · Desenhar a plataforma do agente](../fluxo/04-plataforma.md) (aprofundar), [09 · Montar o ambiente de produção](../fluxo/09-ambiente-de-producao.md) (aprofundar), [11 · Fechar a aprovação de go-live](../fluxo/11-go-live.md) (essencial), [13 · Manter o agente](../fluxo/13-manter.md) (essencial)
 - **Pratique em:** [Produção e operação da plataforma Aurora](../projetos/05-producao-e-operacao/README.md)

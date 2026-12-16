@@ -11,6 +11,7 @@
 
 IA que produz conteúdo novo. Enquadramento geral para conversas com o negócio.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 
 <a id="llm"></a>
 ### How does an LLM work? `visto`
@@ -19,6 +20,7 @@ IA que produz conteúdo novo. Enquadramento geral para conversas com o negócio.
 
 Um modelo que prevê o próximo token muito bem. Tudo o mais (agentes, RAG) é construído em volta disso.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (essencial)
 - **Pré-requisitos:** [Neural network](01-ml-essencial.md#neural-network), [Softmax](01-ml-essencial.md#softmax)
 - **Desbloqueia:** [Tokenization](02-como-llms-funcionam.md#tokenization), [Hallucination](02-como-llms-funcionam.md#hallucination), [Embeddings](02-como-llms-funcionam.md#embeddings), [Guardrails](09-seguranca-e-confianca.md#guardrails)
 
@@ -29,6 +31,7 @@ Um modelo que prevê o próximo token muito bem. Tudo o mais (agentes, RAG) é c
 
 Gera um token por vez, cada um dependendo dos anteriores. Explica streaming e por que respostas longas custam tempo.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (essencial)
 - **Desbloqueia:** [Prefill decode](10-latencia-e-custo.md#prefill-decode)
 
 <a id="pretraining"></a>
@@ -38,6 +41,7 @@ Gera um token por vez, cada um dependendo dos anteriores. Explica streaming e po
 
 Como o modelo aprende o mundo a partir de texto. Explica o corte de conhecimento e por que ele não sabe dos dados do cliente.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 
 <a id="tokenization"></a>
 ### Tokenization in LLMs `visto`
@@ -46,6 +50,7 @@ Como o modelo aprende o mundo a partir de texto. Explica o corte de conhecimento
 
 Texto vira pedaços (tokens). Custo, limite de contexto e erros com números dependem disso.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (essencial)
 - **Pré-requisitos:** [LLM](02-como-llms-funcionam.md#llm)
 - **Desbloqueia:** [BPE](02-como-llms-funcionam.md#bpe), [Context window](02-como-llms-funcionam.md#context-window)
 
@@ -56,6 +61,7 @@ Texto vira pedaços (tokens). Custo, limite de contexto e erros com números dep
 
 O algoritmo mais comum de tokenização. Explica por que português gasta mais tokens que inglês.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 - **Pré-requisitos:** [Tokenization](02-como-llms-funcionam.md#tokenization)
 
 <a id="embeddings"></a>
@@ -65,6 +71,7 @@ O algoritmo mais comum de tokenização. Explica por que português gasta mais t
 
 Significado virando vetor. Pré-requisito direto de busca semântica e RAG.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (essencial)
 - **Pré-requisitos:** [LLM](02-como-llms-funcionam.md#llm)
 - **Desbloqueia:** [Cosine similarity](02-como-llms-funcionam.md#cosine), [Embedding model](05-rag.md#embedding-model), [Sparse dense](05-rag.md#sparse-dense)
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (aprofundar)
@@ -76,6 +83,7 @@ Significado virando vetor. Pré-requisito direto de busca semântica e RAG.
 
 Mede o quão parecidos dois vetores são. É a conta por trás da busca vetorial.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 - **Pré-requisitos:** [Embeddings](02-como-llms-funcionam.md#embeddings)
 - **Desbloqueia:** [Semantic search](05-rag.md#semantic-search)
 
@@ -86,6 +94,7 @@ Mede o quão parecidos dois vetores são. É a conta por trás da busca vetorial
 
 A arquitetura dos LLMs atuais. Saber o desenho geral basta para o FDE.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 - **Pré-requisitos:** [Neural network](01-ml-essencial.md#neural-network)
 - **Desbloqueia:** [Self attention](02-como-llms-funcionam.md#self-attention)
 
@@ -96,6 +105,7 @@ A arquitetura dos LLMs atuais. Saber o desenho geral basta para o FDE.
 
 Cada token olha para os outros para entender contexto. Explica o custo de contextos longos.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 - **Pré-requisitos:** [Transformer](02-como-llms-funcionam.md#transformer)
 - **Desbloqueia:** [KV cache](10-latencia-e-custo.md#kv-cache)
 
@@ -106,6 +116,7 @@ Cada token olha para os outros para entender contexto. Explica o custo de contex
 
 Como as arquiteturas mudaram. Contexto histórico; leitura opcional.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 
 <a id="greedy-beam"></a>
 ### How do Greedy Decoding and Beam Search differ?
@@ -114,6 +125,7 @@ Como as arquiteturas mudaram. Contexto histórico; leitura opcional.
 
 Estratégias para escolher tokens. Ajuda a entender variação entre respostas.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 
 <a id="temperature"></a>
 ### How does Temperature control LLM output? `visto`
@@ -122,6 +134,7 @@ Estratégias para escolher tokens. Ajuda a entender variação entre respostas.
 
 Controla criatividade vs previsibilidade. Para agentes de processo, normalmente baixa.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (essencial)
 - **Pré-requisitos:** [Softmax](01-ml-essencial.md#softmax), [Logits](01-ml-essencial.md#logits)
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (aprofundar)
 - **Pratique em:** [Triagem de mensagens de clientes](../projetos/01-triagem-de-mensagens/README.md)
@@ -133,6 +146,7 @@ Controla criatividade vs previsibilidade. Para agentes de processo, normalmente 
 
 Outros botões de amostragem. Raramente o gargalo, mas cai em entrevista.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 
 <a id="stop-tokens"></a>
 ### Stop Tokens in LLMs
@@ -141,6 +155,7 @@ Outros botões de amostragem. Raramente o gargalo, mas cai em entrevista.
 
 Como o modelo sabe parar. Útil ao montar saídas estruturadas.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 
 <a id="logprobs"></a>
 ### What are Log Probabilities (Logprobs) in LLMs?
@@ -149,6 +164,7 @@ Como o modelo sabe parar. Útil ao montar saídas estruturadas.
 
 A confiança do modelo em cada token. Pode virar sinal de "escalar para humano".
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 - **Pré-requisitos:** [Logits](01-ml-essencial.md#logits)
 - **Usado no fluxo:** [07 · Criar os evals](../fluxo/07-evals.md) (aprofundar)
 
@@ -159,6 +175,7 @@ A confiança do modelo em cada token. Pode virar sinal de "escalar para humano".
 
 Mostrar a resposta enquanto é gerada. Muda a percepção de latência do usuário.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (essencial)
 - **Desbloqueia:** [Streaming TTS](13-agente-de-voz.md#streaming-tts)
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (aprofundar)
 
@@ -169,6 +186,7 @@ Mostrar a resposta enquanto é gerada. Muda a percepção de latência do usuár
 
 Quanto texto o modelo vê de uma vez. Define se cabe o documento inteiro ou se precisa de RAG.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (essencial)
 - **Pré-requisitos:** [Tokenization](02-como-llms-funcionam.md#tokenization)
 - **Desbloqueia:** [Lost in the middle](02-como-llms-funcionam.md#lost-in-the-middle), [Context engineering](04-prompt-e-contexto.md#context-engineering)
 - **Usado no fluxo:** [02 · Descobrir o caso de uso](../fluxo/02-descobrir.md) (essencial)
@@ -180,6 +198,7 @@ Quanto texto o modelo vê de uma vez. Define se cabe o documento inteiro ou se p
 
 Informação no meio de contextos longos é mais esquecida. Motivo para não "jogar tudo no prompt".
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (essencial)
 - **Pré-requisitos:** [Context window](02-como-llms-funcionam.md#context-window)
 - **Usado no fluxo:** [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (essencial)
 
@@ -190,6 +209,7 @@ Informação no meio de contextos longos é mais esquecida. Motivo para não "jo
 
 Por que o modelo inventa com confiança. Você vai explicar isso em toda primeira reunião.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (essencial)
 - **Pré-requisitos:** [LLM](02-como-llms-funcionam.md#llm), [Softmax](01-ml-essencial.md#softmax)
 - **Usado no fluxo:** [02 · Descobrir o caso de uso](../fluxo/02-descobrir.md) (essencial), [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (essencial)
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)

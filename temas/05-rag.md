@@ -11,6 +11,7 @@
 
 Buscar trechos relevantes e entregá-los ao modelo antes da resposta. Resolve "o modelo não conhece nossos dados".
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (essencial)
 - **Pré-requisitos:** [Semantic search](05-rag.md#semantic-search), [Prompt engineering](04-prompt-e-contexto.md#prompt-engineering)
 - **Desbloqueia:** [Chunking](05-rag.md#chunking), [HyDE](05-rag.md#hyde), [Query rewriting](05-rag.md#query-rewriting), [Agentic RAG](05-rag.md#agentic-rag), [GraphRAG](05-rag.md#graphrag), [Vectorless RAG](05-rag.md#vectorless-rag), [RAG evaluation](08-avaliacao-e-observabilidade.md#rag-evaluation), [RAG vs fine-tuning](11-fine-tuning.md#rag-vs-ft)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (essencial), [06 · Construir o protótipo](../fluxo/06-prototipo.md) (essencial)
@@ -23,6 +24,7 @@ Buscar trechos relevantes e entregá-los ao modelo antes da resposta. Resolve "o
 
 O modelo que gera os vetores. Escolher bem (idioma, domínio) muda a qualidade da busca.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (essencial)
 - **Pré-requisitos:** [Embeddings](02-como-llms-funcionam.md#embeddings)
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
 
@@ -33,6 +35,7 @@ O modelo que gera os vetores. Escolher bem (idioma, domínio) muda a qualidade d
 
 Banco que guarda e busca vetores. Qdrant, pgvector e afins; você viu Qdrant na trilha.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (essencial)
 - **Pré-requisitos:** [Semantic search](05-rag.md#semantic-search)
 - **Desbloqueia:** [ANN](05-rag.md#ann)
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
@@ -44,6 +47,7 @@ Banco que guarda e busca vetores. Qdrant, pgvector e afins; você viu Qdrant na 
 
 Busca aproximada para ser rápida em milhões de vetores. Troca um pouco de precisão por velocidade.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 - **Pré-requisitos:** [Vector db](05-rag.md#vector-db)
 - **Desbloqueia:** [HNSW](05-rag.md#hnsw)
 
@@ -54,6 +58,7 @@ Busca aproximada para ser rápida em milhões de vetores. Troca um pouco de prec
 
 O índice ANN mais usado. Útil para ajustar performance de busca.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 - **Pré-requisitos:** [ANN](05-rag.md#ann)
 
 <a id="semantic-search"></a>
@@ -63,6 +68,7 @@ O índice ANN mais usado. Útil para ajustar performance de busca.
 
 Buscar por significado, não por palavra exata.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (essencial)
 - **Pré-requisitos:** [Cosine similarity](02-como-llms-funcionam.md#cosine)
 - **Desbloqueia:** [Vector db](05-rag.md#vector-db), [Hybrid search](05-rag.md#hybrid-search), [RAG](05-rag.md#rag), [Entender bases de código e legado](15-ai-sdlc.md#sdlc-conhecimento-codigo)
 
@@ -73,6 +79,7 @@ Buscar por significado, não por palavra exata.
 
 Índice de palavras para documentos, a base da busca tradicional. Ainda vence para códigos, nomes e IDs.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 - **Desbloqueia:** [BM25](05-rag.md#bm25)
 
 <a id="bm25"></a>
@@ -82,6 +89,7 @@ Buscar por significado, não por palavra exata.
 
 O ranqueamento clássico por palavra-chave. Metade da busca híbrida.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (essencial)
 - **Pré-requisitos:** [Inverted index](05-rag.md#inverted-index)
 - **Desbloqueia:** [Sparse dense](05-rag.md#sparse-dense)
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
@@ -93,6 +101,7 @@ O ranqueamento clássico por palavra-chave. Metade da busca híbrida.
 
 Vetores de palavras vs vetores de significado. Você tem script disso na trilha.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 - **Pré-requisitos:** [BM25](05-rag.md#bm25), [Embeddings](02-como-llms-funcionam.md#embeddings)
 - **Desbloqueia:** [Hybrid search](05-rag.md#hybrid-search)
 
@@ -103,6 +112,7 @@ Vetores de palavras vs vetores de significado. Você tem script disso na trilha.
 
 Combinar palavra-chave e semântica. Costuma ser o melhor padrão inicial em dados corporativos.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (essencial)
 - **Pré-requisitos:** [Sparse dense](05-rag.md#sparse-dense), [Semantic search](05-rag.md#semantic-search)
 - **Desbloqueia:** [Reranker](05-rag.md#reranker)
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (essencial)
@@ -115,6 +125,7 @@ Combinar palavra-chave e semântica. Costuma ser o melhor padrão inicial em dad
 
 Um segundo modelo reordena os candidatos. Um dos ganhos mais baratos de qualidade.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (essencial)
 - **Pré-requisitos:** [Hybrid search](05-rag.md#hybrid-search)
 - **Desbloqueia:** [ColBERT](05-rag.md#colbert)
 - **Usado no fluxo:** [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (essencial)
@@ -127,6 +138,7 @@ Um segundo modelo reordena os candidatos. Um dos ganhos mais baratos de qualidad
 
 Extrair texto de imagens e PDFs escaneados. Muito dado de cliente regulado ainda está em papel.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 - **Usado no fluxo:** [02 · Descobrir o caso de uso](../fluxo/02-descobrir.md) (aprofundar)
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
 
@@ -137,6 +149,7 @@ Extrair texto de imagens e PDFs escaneados. Muito dado de cliente regulado ainda
 
 Como cortar documentos em pedaços. Chunking ruim é a causa mais comum de RAG ruim.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (essencial)
 - **Pré-requisitos:** [RAG](05-rag.md#rag)
 - **Desbloqueia:** [Contextual retrieval](05-rag.md#contextual-retrieval)
 - **Usado no fluxo:** [06 · Construir o protótipo](../fluxo/06-prototipo.md) (essencial)
@@ -149,6 +162,7 @@ Como cortar documentos em pedaços. Chunking ruim é a causa mais comum de RAG r
 
 Acrescentar contexto do documento a cada chunk antes de indexar. Reduz buscas que trazem o trecho errado.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (essencial)
 - **Pré-requisitos:** [Chunking](05-rag.md#chunking)
 - **Usado no fluxo:** [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (essencial)
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
@@ -160,6 +174,7 @@ Acrescentar contexto do documento a cada chunk antes de indexar. Reduz buscas qu
 
 Gerar uma resposta hipotética e buscar por ela. Ajuda quando a pergunta e o documento usam palavras diferentes.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 - **Pré-requisitos:** [RAG](05-rag.md#rag)
 - **Usado no fluxo:** [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (aprofundar)
 
@@ -170,6 +185,7 @@ Gerar uma resposta hipotética e buscar por ela. Ajuda quando a pergunta e o doc
 
 Reescrever ou multiplicar a pergunta antes de buscar. Bom para perguntas vagas de usuários.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 - **Pré-requisitos:** [RAG](05-rag.md#rag)
 - **Usado no fluxo:** [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (aprofundar)
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
@@ -181,6 +197,7 @@ Reescrever ou multiplicar a pergunta antes de buscar. Bom para perguntas vagas d
 
 Busca que compara token a token. Mais precisa e mais cara; para quando o híbrido não basta.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 - **Pré-requisitos:** [Reranker](05-rag.md#reranker)
 - **Usado no fluxo:** [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (aprofundar)
 
@@ -191,6 +208,7 @@ Busca que compara token a token. Mais precisa e mais cara; para quando o híbrid
 
 Vetores para imagens. Para catálogos de produto e documentos visuais.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 
 <a id="embedding-cache"></a>
 ### How does an Embedding Cache work?
@@ -199,6 +217,7 @@ Vetores para imagens. Para catálogos de produto e documentos visuais.
 
 Não recalcular vetores já calculados. Economia simples na ingestão.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 
 <a id="semantic-cache"></a>
 ### How does Semantic Caching work?
@@ -207,6 +226,7 @@ Não recalcular vetores já calculados. Economia simples na ingestão.
 
 Reaproveitar respostas para perguntas parecidas. Corta custo, mas exige cuidado com dados que mudam.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 - **Usado no fluxo:** [09 · Montar o ambiente de produção](../fluxo/09-ambiente-de-producao.md) (aprofundar), [12 · Planejar o rollout](../fluxo/12-rollout.md) (aprofundar)
 - **Pratique em:** [Produção e operação da plataforma Aurora](../projetos/05-producao-e-operacao/README.md)
 
@@ -217,6 +237,7 @@ Reaproveitar respostas para perguntas parecidas. Corta custo, mas exige cuidado 
 
 O agente decide quando, onde e quantas vezes buscar. Passo natural quando um RAG fixo não dá conta.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 - **Pré-requisitos:** [RAG](05-rag.md#rag), [Agent loop](06-agentes-e-ferramentas.md#agent-loop)
 - **Usado no fluxo:** [03 · Desenhar a arquitetura do agente](../fluxo/03-arquitetura-do-agente.md) (essencial)
 
@@ -227,6 +248,7 @@ O agente decide quando, onde e quantas vezes buscar. Passo natural quando um RAG
 
 Usar um grafo de conhecimento para perguntas sobre relações. Caro de montar; use quando relações importam.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 - **Pré-requisitos:** [RAG](05-rag.md#rag)
 
 <a id="vectorless-rag"></a>
@@ -236,6 +258,7 @@ Usar um grafo de conhecimento para perguntas sobre relações. Caro de montar; u
 
 RAG sem banco vetorial (navegação, busca por palavra, ferramentas). Às vezes é a solução mais simples.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (complementar)
 - **Pré-requisitos:** [RAG](05-rag.md#rag)
 
 <a id="text-to-sql"></a>
@@ -245,6 +268,7 @@ RAG sem banco vetorial (navegação, busca por palavra, ferramentas). Às vezes 
 
 Pergunta em linguagem natural vira SQL. Seu ponto forte como analytics engineer: dados estruturados são outro tipo de RAG.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (essencial)
 - **Pré-requisitos:** [Prompt engineering](04-prompt-e-contexto.md#prompt-engineering), [Constrained decoding](06-agentes-e-ferramentas.md#constrained-decoding)
 - **Usado no fluxo:** [02 · Descobrir o caso de uso](../fluxo/02-descobrir.md) (aprofundar)
 - **Pratique em:** [Analista de dados conversacional (text-to-SQL + MCP)](../projetos/02-analista-de-dados-conversacional/README.md)

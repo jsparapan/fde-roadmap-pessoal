@@ -11,4 +11,5 @@
 
 Vídeo-mapa dos seis conceitos. Serve para você conseguir explicar cada um em uma frase e dizer quando ele entra na solução.
 
+- **Onde estudar:** [M0 · Ponto de partida](../estudo/M00-ponto-de-partida.md) (essencial)
 - **Usado no fluxo:** [01 · Priorizar o caso de uso](../fluxo/01-priorizar.md) (essencial)

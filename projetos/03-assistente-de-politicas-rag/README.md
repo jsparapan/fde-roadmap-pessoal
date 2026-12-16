@@ -4,6 +4,8 @@
 
 [← Projetos](../README.md)
 
+**Antes de começar, termine:** [M6 · RAG e dados estruturados](../../estudo/M06-rag-e-dados.md)
+
 ## O problema do cliente
 
 Atendentes da Aurora perdem tempo procurando regras de troca, reembolso, garantia e direitos do consumidor espalhadas em PDFs e páginas internas, e erram quando a regra mudou.

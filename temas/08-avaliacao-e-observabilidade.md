@@ -11,6 +11,7 @@
 
 Métricas, benchmarks e métodos. A base para montar o golden dataset e o harness.
 
+- **Onde estudar:** [M3 · Avaliação (evals)](../estudo/M03-avaliacao.md) (essencial)
 - **Pré-requisitos:** [Precision/recall](01-ml-essencial.md#precision-recall)
 - **Desbloqueia:** [LLM as judge](08-avaliacao-e-observabilidade.md#llm-as-judge), [RAG evaluation](08-avaliacao-e-observabilidade.md#rag-evaluation), [Agent evaluation](08-avaliacao-e-observabilidade.md#agent-evaluation), [Drift](08-avaliacao-e-observabilidade.md#drift), [LLMOps](12-system-design-e-infra.md#llmops), [Verificação do que o agente produz](15-ai-sdlc.md#sdlc-verificacao), [Medir o impacto real da IA](15-ai-sdlc.md#sdlc-medicao)
 - **Usado no fluxo:** [02 · Descobrir o caso de uso](../fluxo/02-descobrir.md) (essencial), [05 · Desenhar os critérios de aceite](../fluxo/05-criterios-de-aceite.md) (essencial), [07 · Criar os evals](../fluxo/07-evals.md) (essencial), [11 · Fechar a aprovação de go-live](../fluxo/11-go-live.md) (essencial), [13 · Manter o agente](../fluxo/13-manter.md) (essencial)
@@ -23,6 +24,7 @@ Métricas, benchmarks e métodos. A base para montar o golden dataset e o harnes
 
 Um modelo corrige outro usando uma rubrica. Para casos de julgamento onde não há resposta exata.
 
+- **Onde estudar:** [M3 · Avaliação (evals)](../estudo/M03-avaliacao.md) (essencial)
 - **Pré-requisitos:** [LLM evaluation](08-avaliacao-e-observabilidade.md#llm-evaluation)
 - **Usado no fluxo:** [05 · Desenhar os critérios de aceite](../fluxo/05-criterios-de-aceite.md) (aprofundar), [07 · Criar os evals](../fluxo/07-evals.md) (essencial)
 - **Pratique em:** [Agente de análise de reembolso (fluxo completo)](../projetos/04-agente-de-reembolso/README.md)
@@ -34,6 +36,7 @@ Um modelo corrige outro usando uma rubrica. Para casos de julgamento onde não h
 
 Avaliar busca e resposta separadamente. Você viu RAGAS na trilha.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (essencial)
 - **Pré-requisitos:** [LLM evaluation](08-avaliacao-e-observabilidade.md#llm-evaluation), [RAG](05-rag.md#rag)
 - **Usado no fluxo:** [05 · Desenhar os critérios de aceite](../fluxo/05-criterios-de-aceite.md) (aprofundar), [07 · Criar os evals](../fluxo/07-evals.md) (essencial)
 - **Pratique em:** [Assistente de políticas com RAG](../projetos/03-assistente-de-politicas-rag/README.md)
@@ -45,6 +48,7 @@ Avaliar busca e resposta separadamente. Você viu RAGAS na trilha.
 
 Avaliar resultado final e trajetória (ferramentas certas, ordem certa).
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (essencial)
 - **Pré-requisitos:** [LLM evaluation](08-avaliacao-e-observabilidade.md#llm-evaluation), [Agent loop](06-agentes-e-ferramentas.md#agent-loop)
 - **Desbloqueia:** [Shadow deployment](12-system-design-e-infra.md#shadow-deployment), [Voice eval](13-agente-de-voz.md#voice-eval)
 - **Usado no fluxo:** [05 · Desenhar os critérios de aceite](../fluxo/05-criterios-de-aceite.md) (essencial), [07 · Criar os evals](../fluxo/07-evals.md) (essencial), [10 · Rodar em modo sombra](../fluxo/10-modo-sombra.md) (essencial)
@@ -57,6 +61,7 @@ Avaliar resultado final e trajetória (ferramentas certas, ordem certa).
 
 Traces, spans e métricas. Sem isso não dá para ler o que o agente fez nem fazer hillclimbing.
 
+- **Onde estudar:** [M5 · Agentes, ferramentas e MCP](../estudo/M05-agentes-e-ferramentas.md) (essencial)
 - **Pré-requisitos:** [Agent loop](06-agentes-e-ferramentas.md#agent-loop)
 - **Desbloqueia:** [Shadow deployment](12-system-design-e-infra.md#shadow-deployment), [LLMOps](12-system-design-e-infra.md#llmops)
 - **Usado no fluxo:** [04 · Desenhar a plataforma do agente](../fluxo/04-plataforma.md) (essencial), [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (essencial), [10 · Rodar em modo sombra](../fluxo/10-modo-sombra.md) (essencial), [13 · Manter o agente](../fluxo/13-manter.md) (essencial)
@@ -69,6 +74,7 @@ Traces, spans e métricas. Sem isso não dá para ler o que o agente fez nem faz
 
 Os dados mudam ou a regra muda. Explica por que o agente piora sozinho e por que monitorar sempre.
 
+- **Onde estudar:** [M9 · Produção e system design](../estudo/M09-producao-e-system-design.md) (essencial)
 - **Pré-requisitos:** [LLM evaluation](08-avaliacao-e-observabilidade.md#llm-evaluation)
 - **Usado no fluxo:** [10 · Rodar em modo sombra](../fluxo/10-modo-sombra.md) (essencial), [13 · Manter o agente](../fluxo/13-manter.md) (essencial)
 - **Pratique em:** [Produção e operação da plataforma Aurora](../projetos/05-producao-e-operacao/README.md)

@@ -4,6 +4,8 @@
 
 [← Projetos](../README.md)
 
+**Antes de começar, termine:** [M5 · Agentes, ferramentas e MCP](../../estudo/M05-agentes-e-ferramentas.md), [Especialização: Agentes de voz](../../caminhos/especializacoes.md#voz)
+
 ## O problema do cliente
 
 A Aurora recebe muitas ligações perguntando sobre status de entrega. Quer um agente por voz que consulte o pedido e transfira para humano com contexto quando precisar.

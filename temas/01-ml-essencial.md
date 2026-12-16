@@ -11,6 +11,7 @@
 
 O que é aprender padrões a partir de dados. Base para separar problemas de previsão (ML) de problemas de julgamento com linguagem (LLM).
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 - **Usado no fluxo:** [01 · Priorizar o caso de uso](../fluxo/01-priorizar.md) (essencial)
 
 <a id="supervisionado"></a>
@@ -20,6 +21,7 @@ O que é aprender padrões a partir de dados. Base para separar problemas de pre
 
 Com rótulo vs sem rótulo. No mundo FDE: se o cliente tem histórico rotulado, talvez um classificador simples bata um agente.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 - **Usado no fluxo:** [01 · Priorizar o caso de uso](../fluxo/01-priorizar.md) (essencial)
 
 <a id="feature-engineering"></a>
@@ -29,6 +31,7 @@ Com rótulo vs sem rótulo. No mundo FDE: se o cliente tem histórico rotulado, 
 
 Transformar dados brutos em sinais úteis. Você já faz isso como analytics engineer; aqui é o mesmo raciocínio aplicado a modelos.
 
+- **Onde estudar:** [Especialização: Fundamentos de ML](../caminhos/especializacoes.md#ml)
 
 <a id="one-hot"></a>
 ### What is One-hot Encoding in Machine Learning?
@@ -37,6 +40,7 @@ Transformar dados brutos em sinais úteis. Você já faz isso como analytics eng
 
 Como categorias viram números. Detalhe técnico útil para entender por que embeddings foram um salto.
 
+- **Onde estudar:** [Especialização: Fundamentos de ML](../caminhos/especializacoes.md#ml)
 
 <a id="split"></a>
 ### Why do we split data into train, validation, and test sets?
@@ -45,6 +49,7 @@ Como categorias viram números. Detalhe técnico útil para entender por que emb
 
 Separar dados para não se enganar. É a mesma ideia do conjunto de avaliação "guardado" que nunca entra no hillclimbing.
 
+- **Onde estudar:** [M3 · Avaliação (evals)](../estudo/M03-avaliacao.md) (essencial)
 - **Desbloqueia:** [Fine tuning](11-fine-tuning.md#fine-tuning)
 - **Usado no fluxo:** [07 · Criar os evals](../fluxo/07-evals.md) (essencial)
 - **Pratique em:** [Triagem de mensagens de clientes](../projetos/01-triagem-de-mensagens/README.md)
@@ -56,6 +61,7 @@ Separar dados para não se enganar. É a mesma ideia do conjunto de avaliação 
 
 Modelo simples demais erra sempre; complexo demais decora. Ajuda a reconhecer quando um prompt está "decorando" o conjunto de eval.
 
+- **Onde estudar:** [M3 · Avaliação (evals)](../estudo/M03-avaliacao.md) (complementar)
 - **Usado no fluxo:** [07 · Criar os evals](../fluxo/07-evals.md) (aprofundar)
 
 <a id="epoch-batch"></a>
@@ -65,6 +71,7 @@ Modelo simples demais erra sempre; complexo demais decora. Ajuda a reconhecer qu
 
 Vocabulário de treino. Necessário só quando a conversa chega em fine-tuning.
 
+- **Onde estudar:** [Especialização: Fundamentos de ML](../caminhos/especializacoes.md#ml)
 
 <a id="confusion-matrix"></a>
 ### How does a confusion matrix work?
@@ -73,6 +80,7 @@ Vocabulário de treino. Necessário só quando a conversa chega em fine-tuning.
 
 Tabela de acertos e erros por tipo. É a forma mais clara de mostrar ao cliente onde o agente erra.
 
+- **Onde estudar:** [M3 · Avaliação (evals)](../estudo/M03-avaliacao.md) (essencial)
 - **Desbloqueia:** [Precision/recall](01-ml-essencial.md#precision-recall)
 - **Usado no fluxo:** [02 · Descobrir o caso de uso](../fluxo/02-descobrir.md) (essencial), [05 · Desenhar os critérios de aceite](../fluxo/05-criterios-de-aceite.md) (essencial), [07 · Criar os evals](../fluxo/07-evals.md) (aprofundar)
 - **Pratique em:** [Triagem de mensagens de clientes](../projetos/01-triagem-de-mensagens/README.md)
@@ -84,6 +92,7 @@ Tabela de acertos e erros por tipo. É a forma mais clara de mostrar ao cliente 
 
 Falso alarme vs erro que passou. Em setor regulado, deixar passar costuma custar mais: isso define o peso dos seus corretores.
 
+- **Onde estudar:** [M3 · Avaliação (evals)](../estudo/M03-avaliacao.md) (essencial)
 - **Pré-requisitos:** [Confusion matrix](01-ml-essencial.md#confusion-matrix)
 - **Desbloqueia:** [LLM evaluation](08-avaliacao-e-observabilidade.md#llm-evaluation)
 - **Usado no fluxo:** [02 · Descobrir o caso de uso](../fluxo/02-descobrir.md) (essencial), [05 · Desenhar os critérios de aceite](../fluxo/05-criterios-de-aceite.md) (essencial), [07 · Criar os evals](../fluxo/07-evals.md) (essencial)
@@ -96,6 +105,7 @@ Falso alarme vs erro que passou. Em setor regulado, deixar passar costuma custar
 
 Camadas de pesos que aprendem. Base conceitual para entender o que há dentro de um LLM.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (complementar)
 - **Desbloqueia:** [LLM](02-como-llms-funcionam.md#llm), [Transformer](02-como-llms-funcionam.md#transformer)
 
 <a id="activation"></a>
@@ -105,6 +115,7 @@ Camadas de pesos que aprendem. Base conceitual para entender o que há dentro de
 
 Sigmoid, ReLU, softmax: as não linearidades. Teoria de fundo; leia por cima.
 
+- **Onde estudar:** [Especialização: Fundamentos de ML](../caminhos/especializacoes.md#ml)
 
 <a id="softmax"></a>
 ### What is the Softmax Function and How Does It Work?
@@ -113,6 +124,7 @@ Sigmoid, ReLU, softmax: as não linearidades. Teoria de fundo; leia por cima.
 
 Transforma pontuações em probabilidades. É o que está por trás da escolha do próximo token.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (essencial)
 - **Desbloqueia:** [LLM](02-como-llms-funcionam.md#llm), [Hallucination](02-como-llms-funcionam.md#hallucination), [Temperature](02-como-llms-funcionam.md#temperature)
 
 <a id="logits"></a>
@@ -122,6 +134,7 @@ Transforma pontuações em probabilidades. É o que está por trás da escolha d
 
 As pontuações cruas antes do softmax. Útil para entender logprobs e temperatura.
 
+- **Onde estudar:** [M1 · Como LLMs funcionam](../estudo/M01-como-llms-funcionam.md) (essencial)
 - **Desbloqueia:** [Temperature](02-como-llms-funcionam.md#temperature), [Logprobs](02-como-llms-funcionam.md#logprobs)
 
 <a id="gradient-descent"></a>
@@ -131,6 +144,7 @@ As pontuações cruas antes do softmax. Útil para entender logprobs e temperatu
 
 Como um modelo ajusta pesos para errar menos. Teoria de fundo para fine-tuning.
 
+- **Onde estudar:** [Especialização: Fundamentos de ML](../caminhos/especializacoes.md#ml)
 - **Desbloqueia:** [Fine tuning](11-fine-tuning.md#fine-tuning)
 
 <a id="reinforcement-learning"></a>
@@ -140,4 +154,5 @@ Como um modelo ajusta pesos para errar menos. Teoria de fundo para fine-tuning.
 
 Aprender por recompensa. Base para entender RLHF e modelos de raciocínio.
 
+- **Onde estudar:** [Especialização: Fundamentos de ML](../caminhos/especializacoes.md#ml)
 - **Desbloqueia:** [RLHF](11-fine-tuning.md#rlhf)

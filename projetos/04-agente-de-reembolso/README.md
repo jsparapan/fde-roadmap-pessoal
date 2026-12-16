@@ -4,6 +4,8 @@
 
 [← Projetos](../README.md)
 
+**Antes de começar, termine:** [M7 · Segurança e confiança](../../estudo/M07-seguranca-e-confianca.md), [M9 · Produção e system design](../../estudo/M09-producao-e-system-design.md)
+
 ## O problema do cliente
 
 Analistas da Aurora decidem pedidos de reembolso consultando três sistemas (pedidos, pagamentos, entregas) e a política vigente. É lento, inconsistente entre analistas e, às vezes, aprovam o que a política nega.

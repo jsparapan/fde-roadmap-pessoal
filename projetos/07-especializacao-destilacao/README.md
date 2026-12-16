@@ -4,6 +4,8 @@
 
 [← Projetos](../README.md)
 
+**Antes de começar, termine:** [M8 · Modelos, latência e custo](../../estudo/M08-modelos-latencia-e-custo.md), [Especialização: Customização de modelos](../../caminhos/especializacoes.md#customizacao)
+
 ## O problema do cliente
 
 A triagem do P1 roda em alto volume. A Aurora pergunta se dá para cortar custo com um modelo pequeno, talvez rodando na própria infra.

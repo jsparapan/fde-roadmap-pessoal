@@ -1,5 +1,7 @@
 # Fluxo de trabalho do FDE
 
+> Este é o fechamento do plano de estudo ([M10 · Fechamento: o fluxo do FDE](../estudo/M10-o-fluxo-do-fde.md)). Estude os módulos antes; aqui você junta tudo no método usado em projetos reais. Também serve como guia quando você estiver num projeto de verdade.
+
 Os 13 passos do método que os FDEs da Anthropic usam para levar um agente da ideia à produção ([artigo original](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)). Este é o eixo do repositório: cada passo diz o que acontece, o que você entrega, o que precisa saber (com links para os temas), como se autoavaliar, que perguntas fazer ao cliente, quais decisões aparecem e em qual projeto você pratica.
 
 ```mermaid

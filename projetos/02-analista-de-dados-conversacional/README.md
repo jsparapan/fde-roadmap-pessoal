@@ -4,6 +4,8 @@
 
 [← Projetos](../README.md)
 
+**Antes de começar, termine:** [M5 · Agentes, ferramentas e MCP](../../estudo/M05-agentes-e-ferramentas.md), [M6 · RAG e dados estruturados](../../estudo/M06-rag-e-dados.md)
+
 ## O problema do cliente
 
 Gerentes da Aurora pedem números ao time de dados o dia inteiro ("quanto vendemos em eletrônicos em SP no último trimestre?"). Eles querem perguntar em português e receber o número certo, com o SQL para auditoria.

@@ -11,6 +11,7 @@
 
 Continuar o treino com dados do cliente para ajustar comportamento ou formato.
 
+- **Onde estudar:** [Especialização: Customização de modelos](../caminhos/especializacoes.md#customizacao)
 - **Pré-requisitos:** [Gradient descent](01-ml-essencial.md#gradient-descent), [Train/val/test split](01-ml-essencial.md#split)
 - **Desbloqueia:** [LoRA](11-fine-tuning.md#lora), [Distillation](11-fine-tuning.md#distillation), [RAG vs fine-tuning](11-fine-tuning.md#rag-vs-ft)
 - **Usado no fluxo:** [08 · Hillclimbing nos evals](../fluxo/08-hillclimbing.md) (aprofundar)
@@ -23,6 +24,7 @@ Continuar o treino com dados do cliente para ajustar comportamento ou formato.
 
 RAG para conhecimento que muda; fine-tuning para comportamento estável. Pergunta clássica da primeira reunião.
 
+- **Onde estudar:** [M6 · RAG e dados estruturados](../estudo/M06-rag-e-dados.md) (essencial)
 - **Pré-requisitos:** [RAG](05-rag.md#rag), [Fine tuning](11-fine-tuning.md#fine-tuning)
 - **Usado no fluxo:** [01 · Priorizar o caso de uso](../fluxo/01-priorizar.md) (essencial)
 - **Pratique em:** [Especialização: destilar a triagem num modelo pequeno](../projetos/07-especializacao-destilacao/README.md)
@@ -34,6 +36,7 @@ RAG para conhecimento que muda; fine-tuning para comportamento estável. Pergunt
 
 Treinar o modelo para seguir instruções. Explica por que modelos de chat se comportam como se comportam.
 
+- **Onde estudar:** [Especialização: Customização de modelos](../caminhos/especializacoes.md#customizacao)
 
 <a id="lora"></a>
 ### What is LoRA (Low-Rank Adaptation)? `visto`
@@ -42,6 +45,7 @@ Treinar o modelo para seguir instruções. Explica por que modelos de chat se co
 
 Treinar só pequenas matrizes extras. Fine-tuning barato.
 
+- **Onde estudar:** [Especialização: Customização de modelos](../caminhos/especializacoes.md#customizacao)
 - **Pré-requisitos:** [Fine tuning](11-fine-tuning.md#fine-tuning)
 - **Desbloqueia:** [QLoRA](11-fine-tuning.md#qlora)
 - **Pratique em:** [Especialização: destilar a triagem num modelo pequeno](../projetos/07-especializacao-destilacao/README.md)
@@ -53,6 +57,7 @@ Treinar só pequenas matrizes extras. Fine-tuning barato.
 
 LoRA sobre modelo quantizado. Cabe numa GPU só.
 
+- **Onde estudar:** [Especialização: Customização de modelos](../caminhos/especializacoes.md#customizacao)
 - **Pré-requisitos:** [LoRA](11-fine-tuning.md#lora), [Quantization](10-latencia-e-custo.md#quantization)
 - **Pratique em:** [Especialização: destilar a triagem num modelo pequeno](../projetos/07-especializacao-destilacao/README.md)
 
@@ -63,6 +68,7 @@ LoRA sobre modelo quantizado. Cabe numa GPU só.
 
 Outra forma leve de adaptação. Saiba que existe.
 
+- **Onde estudar:** [Especialização: Customização de modelos](../caminhos/especializacoes.md#customizacao)
 
 <a id="distillation"></a>
 ### How does Knowledge Distillation work?
@@ -71,6 +77,7 @@ Outra forma leve de adaptação. Saiba que existe.
 
 Um modelo grande ensina um pequeno. Caminho para cortar custo em tarefas de alto volume.
 
+- **Onde estudar:** [Especialização: Customização de modelos](../caminhos/especializacoes.md#customizacao)
 - **Pré-requisitos:** [Fine tuning](11-fine-tuning.md#fine-tuning), [SLM](03-escolha-de-modelo.md#slm)
 - **Usado no fluxo:** [13 · Manter o agente](../fluxo/13-manter.md) (aprofundar)
 - **Pratique em:** [Especialização: destilar a triagem num modelo pequeno](../projetos/07-especializacao-destilacao/README.md)
@@ -82,6 +89,7 @@ Um modelo grande ensina um pequeno. Caminho para cortar custo em tarefas de alto
 
 Dados gerados por modelos para treinar. No fluxo da Anthropic, evitado em evals além do protótipo.
 
+- **Onde estudar:** [M3 · Avaliação (evals)](../estudo/M03-avaliacao.md) (complementar)
 - **Usado no fluxo:** [07 · Criar os evals](../fluxo/07-evals.md) (aprofundar)
 - **Pratique em:** [Especialização: destilar a triagem num modelo pequeno](../projetos/07-especializacao-destilacao/README.md)
 
@@ -92,6 +100,7 @@ Dados gerados por modelos para treinar. No fluxo da Anthropic, evitado em evals 
 
 Aprender coisas novas sem esquecer as antigas.
 
+- **Onde estudar:** [Especialização: Customização de modelos](../caminhos/especializacoes.md#customizacao)
 - **Usado no fluxo:** [13 · Manter o agente](../fluxo/13-manter.md) (aprofundar)
 
 <a id="rlhf"></a>
@@ -101,6 +110,7 @@ Aprender coisas novas sem esquecer as antigas.
 
 Ajustar o modelo com preferência humana. Contexto de como os modelos são treinados.
 
+- **Onde estudar:** [Especialização: Customização de modelos](../caminhos/especializacoes.md#customizacao)
 - **Pré-requisitos:** [Reinforcement learning](01-ml-essencial.md#reinforcement-learning)
 - **Desbloqueia:** [DPO](11-fine-tuning.md#dpo)
 
@@ -111,4 +121,5 @@ Ajustar o modelo com preferência humana. Contexto de como os modelos são trein
 
 Alternativa mais simples ao RLHF.
 
+- **Onde estudar:** [Especialização: Customização de modelos](../caminhos/especializacoes.md#customizacao)
 - **Pré-requisitos:** [RLHF](11-fine-tuning.md#rlhf)

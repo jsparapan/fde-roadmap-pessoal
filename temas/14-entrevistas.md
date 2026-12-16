@@ -11,6 +11,7 @@
 
 Construir, depurar e entregar uma funcionalidade de ponta a ponta usando agentes de código. Seus projetos são o treino.
 
+- **Onde estudar:** [M10 · Fechamento: o fluxo do FDE](../estudo/M10-o-fluxo-do-fde.md) (essencial)
 
 <a id="int-system-design"></a>
 ### AI system design
@@ -19,6 +20,7 @@ Construir, depurar e entregar uma funcionalidade de ponta a ponta usando agentes
 
 Desenhar um RAG, um agente ou um agente de voz para um problema, discutindo qualidade, latência, custo e segurança.
 
+- **Onde estudar:** [M10 · Fechamento: o fluxo do FDE](../estudo/M10-o-fluxo-do-fde.md) (essencial)
 
 <a id="int-customer"></a>
 ### Customer scenarios
@@ -27,4 +29,5 @@ Desenhar um RAG, um agente ou um agente de voz para um problema, discutindo qual
 
 Recebe um problema vago e precisa fazer as perguntas certas, definir sucesso e escolher a abordagem. Os templates de descoberta e ARD são o treino.
 
+- **Onde estudar:** [M10 · Fechamento: o fluxo do FDE](../estudo/M10-o-fluxo-do-fde.md) (essencial)
 - **Usado no fluxo:** [01 · Priorizar o caso de uso](../fluxo/01-priorizar.md) (aprofundar), [02 · Descobrir o caso de uso](../fluxo/02-descobrir.md) (aprofundar)
