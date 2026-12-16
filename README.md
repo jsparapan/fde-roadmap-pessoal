@@ -8,7 +8,7 @@ Repositório pessoal para fixar **um fluxo de trabalho de Forward Deployed Engin
 - **Como construir:** os temas de AI SDLC da série [Build without limits](ai-sdlc/README.md) (Indicium AI), separados por edição e consolidados em 14 temas transversais.
 - **Prática:** oito projetos encadeados (P0 a P7) para um cliente fictício, para fechar a lacuna entre estudar e implementar.
 
-Versão visual e interativa: abra [`docs/index.html`](docs/index.html) no navegador, ou publique a pasta `docs/` no GitHub Pages.
+Versão visual e interativa: **[jsparapan.github.io/fde-roadmap-pessoal](https://jsparapan.github.io/fde-roadmap-pessoal/)** (ou abra [`docs/index.html`](docs/index.html) localmente).
 
 ## O fluxo
 
@@ -98,11 +98,11 @@ git init
 git add .
 git commit -m "Meu roadmap de FDE"
 git branch -M main
-git remote add origin https://github.com/<seu-usuario>/fde-roadmap-pessoal.git
+git remote add origin https://github.com/jsparapan/fde-roadmap-pessoal.git
 git push -u origin main
 ```
 
-Para a página visual: em *Settings → Pages*, escolha a branch `main` e a pasta `/docs`. Depois, edite a linha `const REPO_URL = ""` no topo do script de `docs/index.html` com o endereço do repositório, para que os links "abrir em markdown" apontem para o GitHub (abrindo o arquivo localmente, eles já funcionam sem isso). O progresso marcado na página fica salvo só no navegador; o `progresso.md` é a versão versionada.
+A página visual é publicada pelo GitHub Pages (*Settings → Pages*, branch `main`, pasta `/docs`) em https://jsparapan.github.io/fde-roadmap-pessoal/ e se atualiza a cada push. A linha `const REPO_URL` no script de `docs/index.html` já aponta para https://github.com/jsparapan/fde-roadmap-pessoal, para que os links "abrir em markdown" abram os arquivos no GitHub. O progresso marcado na página fica salvo só no navegador; o `progresso.md` é a versão versionada.
 
 ## Créditos
 
